@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:newznab="http://www.newznab.com/DTD/2010/feeds/attributes/">
+<channel>
+<atom:link href="http://servername.com/api" rel="self" type="application/rss+xml" />
+<title>example.com</title>
+<description>example.com API results</description>
+<link>http://servername.com/</link>
+<language>en-gb</language>
+<webMaster>root@example.com (example.com)</webMaster>
+<category></category>
+<image>
+	<url>http://servername.com/theme/black/images/banner.jpg</url>
+	<title>example.com</title>
+	<link>http://servername.com/</link>
+	<description>Visit example.com - search results</description>
+</image>
+<newznab:response offset="0" total="2344"/>
+<item>
+	<title>A.Public.Domain.Album.Name</title>
+	<guid isPermaLink="true">http://servername.com/rss/viewnzb/e9c515e02346086e3a477a5436d7bc8c</guid>
+	<link>http://servername.com/rss/nzb/e9c515e02346086e3a477a5436d7bc8c&amp;i=1&amp;r=18cf9f0a736041465e3bd521d00a90b9</link>
+	<comments>http://servername.com/rss/viewnzb/e9c515e02346086e3a477a5436d7bc8c#comments</comments>
+	<pubDate>Sun, 06 Jun 2010 17:29:23 +0100</pubDate>
+	<category>Music &gt; MP3</category>
+	<description>A public domain album name</description>
+	<enclosure url="http://servername.com/rss/nzb/e9c515e02346086e3a477a5436d7bc8c&amp;i=1&amp;r=18cf9f0a736041465e3bd521d00a90b9" length="154653309" type="application/x-nzb" />
+	<newznab:attr name="category" value="3000" />
+	<newznab:attr name="category" value="3010" />
+	<newznab:attr name="size" value="144967295" />
+	<newznab:attr name="artist" value="Bob Smith" />
+	<newznab:attr name="album" value="Groovy Tunes" />
+	<newznab:attr name="publisher" value="Epic Music" />
+	<newznab:attr name="year" value="2011" />
+	<newznab:attr name="tracks" value="track one|track two|track three" />
+	<newznab:attr name="coverurl" value="http://servername.com/covers/music/12345.jpg" />
+	<newznab:attr name="review" value="This album is great" />
+</item>
+<item>
+	<title>A.Public.Domain.Show.S01E01.XviD-TEAM</title>
+	<guid isPermaLink="true">http://servername.com/rss/viewnzb/5f5d2c7e4e0b7a2a2c7e1b5f1d5e3a9b</guid>
+	<link>http://servername.com/rss/nzb/5f5d2c7e4e0b7a2a2c7e1b5f1d5e3a9b&amp;i=1&amp;r=18cf9f0a736041465e3bd521d00a90b9</link>
+	<comments>http://servername.com/rss/viewnzb/5f5d2c7e4e0b7a2a2c7e1b5f1d5e3a9b#comments</comments>
+	<pubDate>Mon, 7 Jun 2010 09:05:00 +0000</pubDate>
+	<category>TV &gt; XviD</category>
+	<description>A public domain show</description>
+	<enclosure url="http://servername.com/rss/nzb/5f5d2c7e4e0b7a2a2c7e1b5f1d5e3a9b&amp;i=1&amp;r=18cf9f0a736041465e3bd521d00a90b9" length="367345121" type="application/x-nzb" />
+	<newznab:attr name="category" value="5000" />
+	<newznab:attr name="category" value="5030" />
+	<newznab:attr name="size" value="367345121" />
+	<newznab:attr name="season" value="1" />
+	<newznab:attr name="episode" value="1" />
+	<newznab:attr name="files" value="34" />
+	<newznab:attr name="poster" value="yenc@power-post.org (Yenc-PP-GUI)" />
+	<newznab:attr name="group" value="alt.binaries.teevee" />
+	<newznab:attr name="grabs" value="12" />
+	<newznab:attr name="comments" value="2" />
+	<newznab:attr name="password" value="0" />
+	<newznab:attr name="usenetdate" value="Sun, 06 Jun 2010 16:59:02 +0000" />
+</item>
+</channel>
+</rss>

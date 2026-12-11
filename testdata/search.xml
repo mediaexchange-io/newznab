@@ -1,0 +1,1421 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<rss version="2.0"
+    xmlns:atom="http://www.w3.org/2005/Atom"
+    xmlns:newznab="http://www.newznab.com/DTD/2010/feeds/attributes/">
+    <channel>
+        <atom:link href="https://api.example.com/api?apikey=qwertyasdfgzxcvb&amp;t=search&amp;q=the%20odyssey%202026" rel="self" type="application/rss+xml" />
+        <title>api.example.com</title>
+        <description>newznab API</description>
+        <link>http://api.example.com/</link>
+        <language>en-gb</language>
+        <webMaster>info@example.com (newznab)</webMaster>
+        <category></category>
+        <image>
+            <url>https://api.example.com/covers/newznab.png</url>
+            <title>api.example.com</title>
+            <link>http://api.example.com/</link>
+            <description>newznab</description>
+        </image>
+        <newznab:response offset="0" total="146" />
+        <item>
+            <title>The.Odyssey.2026.1080p.UHD.BluRay.DTS-HD.MA.5.1.HDR.x265-CAPTCHA</title>
+            <guid isPermaLink="true">https://example.com/search?guid=6e26d2a6f7174dfe8e40d8726c161fec</guid>
+            <link>https://api.example.com/api?t=get&amp;id=6e26d2a6f7174dfe8e40d8726c161fec&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=6e26d2a6f7174dfe8e40d8726c161fec</comments>
+            <pubDate>Sun, 06 Dec 2026 04:54:40 +0000</pubDate>
+            <category>Movies > BluRay</category>
+            <description>The.Odyssey.2026.1080p.UHD.BluRay.DTS-HD.MA.5.1.HDR.x265-CAPTCHA</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=6e26d2a6f7174dfe8e40d8726c161fec&amp;apikey=qwertyasdfgzxcvb" length="12404001000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2050"/>
+            <newznab:attr name="size" value="12404001000"/>
+            <newznab:attr name="guid" value="6e26d2a6f7174dfe8e40d8726c161fec"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.2160p.REPACK.UHD.Blu-ray.HEVC.DTS-HD.MA5.1-DiY.HDHome</title>
+            <guid isPermaLink="true">https://example.com/search?guid=ffae775030c94263bcf4bcbd5ae6cc1e</guid>
+            <link>https://api.example.com/api?t=get&amp;id=ffae775030c94263bcf4bcbd5ae6cc1e&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=ffae775030c94263bcf4bcbd5ae6cc1e</comments>
+            <pubDate>Fri, 04 Dec 2026 02:02:36 +0000</pubDate>
+            <category>Movies > UHD</category>
+            <description>The.Odyssey.2026.2160p.REPACK.UHD.Blu-ray.HEVC.DTS-HD.MA5.1-DiY.HDHome</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=ffae775030c94263bcf4bcbd5ae6cc1e&amp;apikey=qwertyasdfgzxcvb" length="117539245000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2045"/>
+            <newznab:attr name="size" value="117539245000"/>
+            <newznab:attr name="guid" value="ffae775030c94263bcf4bcbd5ae6cc1e"/>
+        </item>
+        <item>
+            <title>The.Odyssey.Making.Of.2026.DOC.MULTi.AD.1080p.CNLP.WEB.x264-BYOR</title>
+            <guid isPermaLink="true">https://example.com/search?guid=3133a6052978435a8de68dd316e8e7c2</guid>
+            <link>https://api.example.com/api?t=get&amp;id=3133a6052978435a8de68dd316e8e7c2&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=3133a6052978435a8de68dd316e8e7c2</comments>
+            <pubDate>Thu, 26 Nov 2026 05:17:45 +0000</pubDate>
+            <category>Movies > HD</category>
+            <description>The.Odyssey.Making.Of.2026.DOC.MULTi.AD.1080p.CNLP.WEB.x264-BYOR</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=3133a6052978435a8de68dd316e8e7c2&amp;apikey=qwertyasdfgzxcvb" length="690053000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2040"/>
+            <newznab:attr name="size" value="690053000"/>
+            <newznab:attr name="guid" value="3133a6052978435a8de68dd316e8e7c2"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.2160p.UHD.BluRay.DTS-HD.MA.5.1.HDR10.x265.DUAL-FRNcR</title>
+            <guid isPermaLink="true">https://example.com/search?guid=7b5991bd579a4431b609a76dfd406672</guid>
+            <link>https://api.example.com/api?t=get&amp;id=7b5991bd579a4431b609a76dfd406672&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=7b5991bd579a4431b609a76dfd406672</comments>
+            <pubDate>Sun, 22 Nov 2026 09:54:25 +0000</pubDate>
+            <category>Movies > UHD</category>
+            <description>The.Odyssey.2026.2160p.UHD.BluRay.DTS-HD.MA.5.1.HDR10.x265.DUAL-FRNcR</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=7b5991bd579a4431b609a76dfd406672&amp;apikey=qwertyasdfgzxcvb" length="57101616000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2045"/>
+            <newznab:attr name="size" value="57101616000"/>
+            <newznab:attr name="guid" value="7b5991bd579a4431b609a76dfd406672"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.1080p.Blu-ray.Remux.AVC.DTS-HD.MA.5.1-CiNEPHiLES.DUAL-LACTATO</title>
+            <guid isPermaLink="true">https://example.com/search?guid=9758a47e62d841a4a63a1cc1c8bf6876</guid>
+            <link>https://api.example.com/api?t=get&amp;id=9758a47e62d841a4a63a1cc1c8bf6876&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=9758a47e62d841a4a63a1cc1c8bf6876</comments>
+            <pubDate>Sun, 22 Nov 2026 07:54:33 +0000</pubDate>
+            <category>Movies > HD</category>
+            <description>The.Odyssey.2026.1080p.Blu-ray.Remux.AVC.DTS-HD.MA.5.1-CiNEPHiLES.DUAL-LACTATO</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=9758a47e62d841a4a63a1cc1c8bf6876&amp;apikey=qwertyasdfgzxcvb" length="50557386000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2040"/>
+            <newznab:attr name="size" value="50557386000"/>
+            <newznab:attr name="guid" value="9758a47e62d841a4a63a1cc1c8bf6876"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.2160p.iT.WEB-DL.DDP5.1.DV.HDR.H.265.DUAL-BiOMA</title>
+            <guid isPermaLink="true">https://example.com/search?guid=fa4c1483689248d894b21e0fb22a8179</guid>
+            <link>https://api.example.com/api?t=get&amp;id=fa4c1483689248d894b21e0fb22a8179&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=fa4c1483689248d894b21e0fb22a8179</comments>
+            <pubDate>Sun, 22 Nov 2026 02:12:47 +0000</pubDate>
+            <category>Movies > UHD</category>
+            <description>The.Odyssey.2026.2160p.iT.WEB-DL.DDP5.1.DV.HDR.H.265.DUAL-BiOMA</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=fa4c1483689248d894b21e0fb22a8179&amp;apikey=qwertyasdfgzxcvb" length="37203121000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2045"/>
+            <newznab:attr name="size" value="37203121000"/>
+            <newznab:attr name="guid" value="fa4c1483689248d894b21e0fb22a8179"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.720p.WEBRip.DD.5.1.x264-playHD</title>
+            <guid isPermaLink="true">https://example.com/search?guid=afd5dec4e5fe49d187f3bf6c9b357fa9</guid>
+            <link>https://api.example.com/api?t=get&amp;id=afd5dec4e5fe49d187f3bf6c9b357fa9&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=afd5dec4e5fe49d187f3bf6c9b357fa9</comments>
+            <pubDate>Sat, 21 Nov 2026 23:32:52 +0000</pubDate>
+            <category>Movies > HD</category>
+            <description>The.Odyssey.2026.720p.WEBRip.DD.5.1.x264-playHD</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=afd5dec4e5fe49d187f3bf6c9b357fa9&amp;apikey=qwertyasdfgzxcvb" length="10346068000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2040"/>
+            <newznab:attr name="size" value="10346068000"/>
+            <newznab:attr name="guid" value="afd5dec4e5fe49d187f3bf6c9b357fa9"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.720p.BluRay.DDP5.1.x264-playHD.DUAL-EAT</title>
+            <guid isPermaLink="true">https://example.com/search?guid=8ac763b46ee14631b343be447b8ab2f6</guid>
+            <link>https://api.example.com/api?t=get&amp;id=8ac763b46ee14631b343be447b8ab2f6&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=8ac763b46ee14631b343be447b8ab2f6</comments>
+            <pubDate>Sat, 21 Nov 2026 21:51:43 +0000</pubDate>
+            <category>Movies > BluRay</category>
+            <description>The.Odyssey.2026.720p.BluRay.DDP5.1.x264-playHD.DUAL-EAT</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=8ac763b46ee14631b343be447b8ab2f6&amp;apikey=qwertyasdfgzxcvb" length="12274078000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2050"/>
+            <newznab:attr name="size" value="12274078000"/>
+            <newznab:attr name="guid" value="8ac763b46ee14631b343be447b8ab2f6"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.1080p.BluRay.DTS-HD.MA.5.1.10bit.H.265-iVy</title>
+            <guid isPermaLink="true">https://example.com/search?guid=140c89dc9e5e45afbb7d87871f444469</guid>
+            <link>https://api.example.com/api?t=get&amp;id=140c89dc9e5e45afbb7d87871f444469&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=140c89dc9e5e45afbb7d87871f444469</comments>
+            <pubDate>Sat, 21 Nov 2026 13:07:14 +0000</pubDate>
+            <category>Movies > BluRay</category>
+            <description>The.Odyssey.2026.1080p.BluRay.DTS-HD.MA.5.1.10bit.H.265-iVy</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=140c89dc9e5e45afbb7d87871f444469&amp;apikey=qwertyasdfgzxcvb" length="9257962000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2050"/>
+            <newznab:attr name="size" value="9257962000"/>
+            <newznab:attr name="guid" value="140c89dc9e5e45afbb7d87871f444469"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.1080p.WEBRip.DD+5.1.x264-playHD</title>
+            <guid isPermaLink="true">https://example.com/search?guid=f8200d19fe8547579418d42685cfa025</guid>
+            <link>https://api.example.com/api?t=get&amp;id=f8200d19fe8547579418d42685cfa025&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=f8200d19fe8547579418d42685cfa025</comments>
+            <pubDate>Sat, 21 Nov 2026 11:09:51 +0000</pubDate>
+            <category>Movies > HD</category>
+            <description>The.Odyssey.2026.1080p.WEBRip.DD+5.1.x264-playHD</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=f8200d19fe8547579418d42685cfa025&amp;apikey=qwertyasdfgzxcvb" length="23858542000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2040"/>
+            <newznab:attr name="size" value="23858542000"/>
+            <newznab:attr name="guid" value="f8200d19fe8547579418d42685cfa025"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.720p.WEBRip.DD+5.1.x264-playHD</title>
+            <guid isPermaLink="true">https://example.com/search?guid=a703093ff63e450a9e1af72f7d3bc60e</guid>
+            <link>https://api.example.com/api?t=get&amp;id=a703093ff63e450a9e1af72f7d3bc60e&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=a703093ff63e450a9e1af72f7d3bc60e</comments>
+            <pubDate>Sat, 21 Nov 2026 11:07:50 +0000</pubDate>
+            <category>Movies > HD</category>
+            <description>The.Odyssey.2026.720p.WEBRip.DD+5.1.x264-playHD</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=a703093ff63e450a9e1af72f7d3bc60e&amp;apikey=qwertyasdfgzxcvb" length="12170620000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2040"/>
+            <newznab:attr name="size" value="12170620000"/>
+            <newznab:attr name="guid" value="a703093ff63e450a9e1af72f7d3bc60e"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.2160p.WEB-DL.DV.HDR.MULTi-Ben.The.Men</title>
+            <guid isPermaLink="true">https://example.com/search?guid=96f43308f607489cab6d00158b0a78bc</guid>
+            <link>https://api.example.com/api?t=get&amp;id=96f43308f607489cab6d00158b0a78bc&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=96f43308f607489cab6d00158b0a78bc</comments>
+            <pubDate>Sat, 21 Nov 2026 10:33:52 +0000</pubDate>
+            <category>Movies > UHD</category>
+            <description>The.Odyssey.2026.2160p.WEB-DL.DV.HDR.MULTi-Ben.The.Men</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=96f43308f607489cab6d00158b0a78bc&amp;apikey=qwertyasdfgzxcvb" length="48285383000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2045"/>
+            <newznab:attr name="size" value="48285383000"/>
+            <newznab:attr name="guid" value="96f43308f607489cab6d00158b0a78bc"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.2160p.UHD.Blu-ray.HEVC.DTS-HD.MA5.1-DiYHDHome-AsRequested</title>
+            <guid isPermaLink="true">https://example.com/search?guid=1e52d53523b54b7ba7b96f20b3c47feb</guid>
+            <link>https://api.example.com/api?t=get&amp;id=1e52d53523b54b7ba7b96f20b3c47feb&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=1e52d53523b54b7ba7b96f20b3c47feb</comments>
+            <pubDate>Sat, 21 Nov 2026 05:43:43 +0000</pubDate>
+            <category>Movies > UHD</category>
+            <description>The.Odyssey.2026.2160p.UHD.Blu-ray.HEVC.DTS-HD.MA5.1-DiYHDHome-AsRequested</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=1e52d53523b54b7ba7b96f20b3c47feb&amp;apikey=qwertyasdfgzxcvb" length="102310827000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2045"/>
+            <newznab:attr name="size" value="102310827000"/>
+            <newznab:attr name="guid" value="1e52d53523b54b7ba7b96f20b3c47feb"/>
+        </item>
+        <item>
+            <title>The Streamliner-The Thousand Faces Odyssey-24BIT-WEB-FLAC-2026-STONERD</title>
+            <guid isPermaLink="true">https://example.com/search?guid=56533357faa244838d2f151ffcda429a</guid>
+            <link>https://api.example.com/api?t=get&amp;id=56533357faa244838d2f151ffcda429a&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=56533357faa244838d2f151ffcda429a</comments>
+            <pubDate>Fri, 20 Nov 2026 10:26:19 +0000</pubDate>
+            <category>Audio > Lossless</category>
+            <description>The Streamliner-The Thousand Faces Odyssey-24BIT-WEB-FLAC-2026-STONERD</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=56533357faa244838d2f151ffcda429a&amp;apikey=qwertyasdfgzxcvb" length="435652000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="3000"/>
+            <newznab:attr name="category" value="3040"/>
+            <newznab:attr name="size" value="435652000"/>
+            <newznab:attr name="guid" value="56533357faa244838d2f151ffcda429a"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.Hybrid.2160p.UHD.BluRay.DTS-HD.MA.5.1.DV.HDR10P.x265-ATELiER.DUAL-AFLA</title>
+            <guid isPermaLink="true">https://example.com/search?guid=7a4610780e4f4bafb71a67d30994e998</guid>
+            <link>https://api.example.com/api?t=get&amp;id=7a4610780e4f4bafb71a67d30994e998&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=7a4610780e4f4bafb71a67d30994e998</comments>
+            <pubDate>Thu, 19 Nov 2026 19:01:50 +0000</pubDate>
+            <category>Movies > UHD</category>
+            <description>The.Odyssey.2026.Hybrid.2160p.UHD.BluRay.DTS-HD.MA.5.1.DV.HDR10P.x265-ATELiER.DUAL-AFLA</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=7a4610780e4f4bafb71a67d30994e998&amp;apikey=qwertyasdfgzxcvb" length="52043434000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2045"/>
+            <newznab:attr name="size" value="52043434000"/>
+            <newznab:attr name="guid" value="7a4610780e4f4bafb71a67d30994e998"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.2160p.Hybrid.UHD.BluRay.REMUX.DV.HDR10+.MULTi-Ben.The.Men</title>
+            <guid isPermaLink="true">https://example.com/search?guid=992f726a6eb347d6bbfffd0ea555e5cf</guid>
+            <link>https://api.example.com/api?t=get&amp;id=992f726a6eb347d6bbfffd0ea555e5cf&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=992f726a6eb347d6bbfffd0ea555e5cf</comments>
+            <pubDate>Thu, 19 Nov 2026 13:05:44 +0000</pubDate>
+            <category>Movies > UHD</category>
+            <description>The.Odyssey.2026.2160p.Hybrid.UHD.BluRay.REMUX.DV.HDR10+.MULTi-Ben.The.Men</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=992f726a6eb347d6bbfffd0ea555e5cf&amp;apikey=qwertyasdfgzxcvb" length="104584677000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2045"/>
+            <newznab:attr name="size" value="104584677000"/>
+            <newznab:attr name="guid" value="992f726a6eb347d6bbfffd0ea555e5cf"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.Hybrid.2160p.UHD.BluRay.DTS-HD.MA.5.1.DV.HDR10P.x265.DUAL-FRNcR</title>
+            <guid isPermaLink="true">https://example.com/search?guid=c10a3a98e4564ce5af830457fa501da5</guid>
+            <link>https://api.example.com/api?t=get&amp;id=c10a3a98e4564ce5af830457fa501da5&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=c10a3a98e4564ce5af830457fa501da5</comments>
+            <pubDate>Thu, 19 Nov 2026 12:38:35 +0000</pubDate>
+            <category>Movies > UHD</category>
+            <description>The.Odyssey.2026.Hybrid.2160p.UHD.BluRay.DTS-HD.MA.5.1.DV.HDR10P.x265.DUAL-FRNcR</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=c10a3a98e4564ce5af830457fa501da5&amp;apikey=qwertyasdfgzxcvb" length="56159272000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2045"/>
+            <newznab:attr name="size" value="56159272000"/>
+            <newznab:attr name="guid" value="c10a3a98e4564ce5af830457fa501da5"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.UHD.BluRay.2160p.DTS-HD.MA.5.1.DV.HDR10P.HEVC.HYBRID.REMUX-FraMeSToR</title>
+            <guid isPermaLink="true">https://example.com/search?guid=7f319bd9bdd346adaf0e23957d4d4738</guid>
+            <link>https://api.example.com/api?t=get&amp;id=7f319bd9bdd346adaf0e23957d4d4738&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=7f319bd9bdd346adaf0e23957d4d4738</comments>
+            <pubDate>Thu, 19 Nov 2026 12:06:47 +0000</pubDate>
+            <category>Movies > UHD</category>
+            <description>The.Odyssey.2026.UHD.BluRay.2160p.DTS-HD.MA.5.1.DV.HDR10P.HEVC.HYBRID.REMUX-FraMeSToR</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=7f319bd9bdd346adaf0e23957d4d4738&amp;apikey=qwertyasdfgzxcvb" length="93333799000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2045"/>
+            <newznab:attr name="size" value="93333799000"/>
+            <newznab:attr name="guid" value="7f319bd9bdd346adaf0e23957d4d4738"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.2160p.HDR10Plus.DV.BluRay.DTS-HD.MA.x265.HEVC-PSA</title>
+            <guid isPermaLink="true">https://example.com/search?guid=81a5e12f48c544abbd642689b13f654b</guid>
+            <link>https://api.example.com/api?t=get&amp;id=81a5e12f48c544abbd642689b13f654b&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=81a5e12f48c544abbd642689b13f654b</comments>
+            <pubDate>Thu, 19 Nov 2026 11:21:49 +0000</pubDate>
+            <category>Movies > UHD</category>
+            <description>The.Odyssey.2026.2160p.HDR10Plus.DV.BluRay.DTS-HD.MA.x265.HEVC-PSA</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=81a5e12f48c544abbd642689b13f654b&amp;apikey=qwertyasdfgzxcvb" length="11824173000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2045"/>
+            <newznab:attr name="size" value="11824173000"/>
+            <newznab:attr name="guid" value="81a5e12f48c544abbd642689b13f654b"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.2160p.Hybrid.UHD.BluRay.REMUX.DV.HDR10+.MULTi-Ben.The.Men</title>
+            <guid isPermaLink="true">https://example.com/search?guid=a0d8b0530fb2490f8bcdabb6c521bae6</guid>
+            <link>https://api.example.com/api?t=get&amp;id=a0d8b0530fb2490f8bcdabb6c521bae6&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=a0d8b0530fb2490f8bcdabb6c521bae6</comments>
+            <pubDate>Thu, 19 Nov 2026 10:03:12 +0000</pubDate>
+            <category>Movies > UHD</category>
+            <description>The.Odyssey.2026.2160p.Hybrid.UHD.BluRay.REMUX.DV.HDR10+.MULTi-Ben.The.Men</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=a0d8b0530fb2490f8bcdabb6c521bae6&amp;apikey=qwertyasdfgzxcvb" length="121292238000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2045"/>
+            <newznab:attr name="size" value="121292238000"/>
+            <newznab:attr name="guid" value="a0d8b0530fb2490f8bcdabb6c521bae6"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.1080p.BluRay.DTS-HD.MA.5.1.10bit.H.265-iVy</title>
+            <guid isPermaLink="true">https://example.com/search?guid=26f23628180e4ea393bcb2d645356253</guid>
+            <link>https://api.example.com/api?t=get&amp;id=26f23628180e4ea393bcb2d645356253&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=26f23628180e4ea393bcb2d645356253</comments>
+            <pubDate>Thu, 19 Nov 2026 07:35:13 +0000</pubDate>
+            <category>Movies > BluRay</category>
+            <description>The.Odyssey.2026.1080p.BluRay.DTS-HD.MA.5.1.10bit.H.265-iVy</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=26f23628180e4ea393bcb2d645356253&amp;apikey=qwertyasdfgzxcvb" length="8577525000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2050"/>
+            <newznab:attr name="size" value="8577525000"/>
+            <newznab:attr name="guid" value="26f23628180e4ea393bcb2d645356253"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.Hybrid.2160p.UHD.Blu-ray.Remux.DV.HDR10P.HEVC.DTS-HD.MA.5.1-CiNEPHiLES.DUAL-Rick.SD</title>
+            <guid isPermaLink="true">https://example.com/search?guid=93a9d67797ea4470885a980df7fe3dd4</guid>
+            <link>https://api.example.com/api?t=get&amp;id=93a9d67797ea4470885a980df7fe3dd4&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=93a9d67797ea4470885a980df7fe3dd4</comments>
+            <pubDate>Thu, 19 Nov 2026 02:46:07 +0000</pubDate>
+            <category>Movies > UHD</category>
+            <description>The.Odyssey.2026.Hybrid.2160p.UHD.Blu-ray.Remux.DV.HDR10P.HEVC.DTS-HD.MA.5.1-CiNEPHiLES.DUAL-Rick.SD</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=93a9d67797ea4470885a980df7fe3dd4&amp;apikey=qwertyasdfgzxcvb" length="97119733000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2045"/>
+            <newznab:attr name="size" value="97119733000"/>
+            <newznab:attr name="guid" value="93a9d67797ea4470885a980df7fe3dd4"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.2160p.UHD.Blu-ray.Remux.HDR.HEVC.DTS-HD.MA.5.1-CiNEPHiLES.DUAL-LACTATO</title>
+            <guid isPermaLink="true">https://example.com/search?guid=9eb30fd5265c40829e241edabeb1635e</guid>
+            <link>https://api.example.com/api?t=get&amp;id=9eb30fd5265c40829e241edabeb1635e&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=9eb30fd5265c40829e241edabeb1635e</comments>
+            <pubDate>Wed, 18 Nov 2026 14:09:47 +0000</pubDate>
+            <category>Movies > UHD</category>
+            <description>The.Odyssey.2026.2160p.UHD.Blu-ray.Remux.HDR.HEVC.DTS-HD.MA.5.1-CiNEPHiLES.DUAL-LACTATO</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=9eb30fd5265c40829e241edabeb1635e&amp;apikey=qwertyasdfgzxcvb" length="99230676000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2045"/>
+            <newznab:attr name="size" value="99230676000"/>
+            <newznab:attr name="guid" value="9eb30fd5265c40829e241edabeb1635e"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.1080p.AMZN.WEB-DL.DDP5.1.H.264.DUAL-BiOMA</title>
+            <guid isPermaLink="true">https://example.com/search?guid=59caebd0e3d441739be8ea6496179ded</guid>
+            <link>https://api.example.com/api?t=get&amp;id=59caebd0e3d441739be8ea6496179ded&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=59caebd0e3d441739be8ea6496179ded</comments>
+            <pubDate>Wed, 18 Nov 2026 12:39:40 +0000</pubDate>
+            <category>Movies > HD</category>
+            <description>The.Odyssey.2026.1080p.AMZN.WEB-DL.DDP5.1.H.264.DUAL-BiOMA</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=59caebd0e3d441739be8ea6496179ded&amp;apikey=qwertyasdfgzxcvb" length="12075714000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2040"/>
+            <newznab:attr name="size" value="12075714000"/>
+            <newznab:attr name="guid" value="59caebd0e3d441739be8ea6496179ded"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.2160p.UHD.BluRay.DTS-HD.MA.5.1.HDR10.x265.DUAL-FRNcR</title>
+            <guid isPermaLink="true">https://example.com/search?guid=5ca0df0966a44640b22456f8f38f6b77</guid>
+            <link>https://api.example.com/api?t=get&amp;id=5ca0df0966a44640b22456f8f38f6b77&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=5ca0df0966a44640b22456f8f38f6b77</comments>
+            <pubDate>Wed, 18 Nov 2026 10:17:53 +0000</pubDate>
+            <category>Movies > UHD</category>
+            <description>The.Odyssey.2026.2160p.UHD.BluRay.DTS-HD.MA.5.1.HDR10.x265.DUAL-FRNcR</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=5ca0df0966a44640b22456f8f38f6b77&amp;apikey=qwertyasdfgzxcvb" length="56055568000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2045"/>
+            <newznab:attr name="size" value="56055568000"/>
+            <newznab:attr name="guid" value="5ca0df0966a44640b22456f8f38f6b77"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.1080p.BluRay.DDP5.1.x264-ZoroSenpai.DUAL-Tontom</title>
+            <guid isPermaLink="true">https://example.com/search?guid=404d0356580d46e4839682856067e1b3</guid>
+            <link>https://api.example.com/api?t=get&amp;id=404d0356580d46e4839682856067e1b3&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=404d0356580d46e4839682856067e1b3</comments>
+            <pubDate>Wed, 18 Nov 2026 09:16:30 +0000</pubDate>
+            <category>Movies > BluRay</category>
+            <description>The.Odyssey.2026.1080p.BluRay.DDP5.1.x264-ZoroSenpai.DUAL-Tontom</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=404d0356580d46e4839682856067e1b3&amp;apikey=qwertyasdfgzxcvb" length="26201542000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2050"/>
+            <newznab:attr name="size" value="26201542000"/>
+            <newznab:attr name="guid" value="404d0356580d46e4839682856067e1b3"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.2160p.UHD.BluRay.DTS-HD.MA.5.1.HDR10.x265-FRNcR</title>
+            <guid isPermaLink="true">https://example.com/search?guid=0b21baa97f114a639d1958498ab85cba</guid>
+            <link>https://api.example.com/api?t=get&amp;id=0b21baa97f114a639d1958498ab85cba&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=0b21baa97f114a639d1958498ab85cba</comments>
+            <pubDate>Wed, 18 Nov 2026 07:27:57 +0000</pubDate>
+            <category>Movies > UHD</category>
+            <description>The.Odyssey.2026.2160p.UHD.BluRay.DTS-HD.MA.5.1.HDR10.x265-FRNcR</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=0b21baa97f114a639d1958498ab85cba&amp;apikey=qwertyasdfgzxcvb" length="55151717000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2045"/>
+            <newznab:attr name="size" value="55151717000"/>
+            <newznab:attr name="guid" value="0b21baa97f114a639d1958498ab85cba"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.1080p.BluRay.DDP5.1.x264-ZoroSenpai.DUAL-EAT</title>
+            <guid isPermaLink="true">https://example.com/search?guid=eb1c2984a39a47e09438d192c987ef1c</guid>
+            <link>https://api.example.com/api?t=get&amp;id=eb1c2984a39a47e09438d192c987ef1c&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=eb1c2984a39a47e09438d192c987ef1c</comments>
+            <pubDate>Wed, 18 Nov 2026 04:23:26 +0000</pubDate>
+            <category>Movies > BluRay</category>
+            <description>The.Odyssey.2026.1080p.BluRay.DDP5.1.x264-ZoroSenpai.DUAL-EAT</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=eb1c2984a39a47e09438d192c987ef1c&amp;apikey=qwertyasdfgzxcvb" length="26175104000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2050"/>
+            <newznab:attr name="size" value="26175104000"/>
+            <newznab:attr name="guid" value="eb1c2984a39a47e09438d192c987ef1c"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.Hybrid.2160p.UHD.Blu-ray.Remux.DV.HDR10P.HEVC.DTS-HD.MA.5.1-CiNEPHiLES</title>
+            <guid isPermaLink="true">https://example.com/search?guid=8f596b7ff23245d6aac026fcd1919437</guid>
+            <link>https://api.example.com/api?t=get&amp;id=8f596b7ff23245d6aac026fcd1919437&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=8f596b7ff23245d6aac026fcd1919437</comments>
+            <pubDate>Wed, 18 Nov 2026 01:39:15 +0000</pubDate>
+            <category>Movies > UHD</category>
+            <description>The.Odyssey.2026.Hybrid.2160p.UHD.Blu-ray.Remux.DV.HDR10P.HEVC.DTS-HD.MA.5.1-CiNEPHiLES</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=8f596b7ff23245d6aac026fcd1919437&amp;apikey=qwertyasdfgzxcvb" length="92965247000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2045"/>
+            <newznab:attr name="size" value="92965247000"/>
+            <newznab:attr name="guid" value="8f596b7ff23245d6aac026fcd1919437"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.1080p.MA.WEB-DL.DTS5.1.H.265-RUDR</title>
+            <guid isPermaLink="true">https://example.com/search?guid=9e4e138e69514769a1f9f1bad2489965</guid>
+            <link>https://api.example.com/api?t=get&amp;id=9e4e138e69514769a1f9f1bad2489965&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=9e4e138e69514769a1f9f1bad2489965</comments>
+            <pubDate>Tue, 17 Nov 2026 23:50:58 +0000</pubDate>
+            <category>Movies > HD</category>
+            <description>The.Odyssey.2026.1080p.MA.WEB-DL.DTS5.1.H.265-RUDR</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=9e4e138e69514769a1f9f1bad2489965&amp;apikey=qwertyasdfgzxcvb" length="11974654000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2040"/>
+            <newznab:attr name="size" value="11974654000"/>
+            <newznab:attr name="guid" value="9e4e138e69514769a1f9f1bad2489965"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.720p.BluRay.DDP5.1.x264-playHD.DUAL-EAT</title>
+            <guid isPermaLink="true">https://example.com/search?guid=b197621977914b75aa3de73bb72dd8e2</guid>
+            <link>https://api.example.com/api?t=get&amp;id=b197621977914b75aa3de73bb72dd8e2&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=b197621977914b75aa3de73bb72dd8e2</comments>
+            <pubDate>Tue, 17 Nov 2026 19:37:35 +0000</pubDate>
+            <category>Movies > BluRay</category>
+            <description>The.Odyssey.2026.720p.BluRay.DDP5.1.x264-playHD.DUAL-EAT</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=b197621977914b75aa3de73bb72dd8e2&amp;apikey=qwertyasdfgzxcvb" length="12052288000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2050"/>
+            <newznab:attr name="size" value="12052288000"/>
+            <newznab:attr name="guid" value="b197621977914b75aa3de73bb72dd8e2"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.2160p.MA.WEB-DL.DV.HDR.MULTi-Ben.The.Men</title>
+            <guid isPermaLink="true">https://example.com/search?guid=1fb74600cfb049d69ebc9d6a467a7e79</guid>
+            <link>https://api.example.com/api?t=get&amp;id=1fb74600cfb049d69ebc9d6a467a7e79&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=1fb74600cfb049d69ebc9d6a467a7e79</comments>
+            <pubDate>Tue, 17 Nov 2026 18:32:55 +0000</pubDate>
+            <category>Movies > UHD</category>
+            <description>The.Odyssey.2026.2160p.MA.WEB-DL.DV.HDR.MULTi-Ben.The.Men</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=1fb74600cfb049d69ebc9d6a467a7e79&amp;apikey=qwertyasdfgzxcvb" length="58085727000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2045"/>
+            <newznab:attr name="size" value="58085727000"/>
+            <newznab:attr name="guid" value="1fb74600cfb049d69ebc9d6a467a7e79"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.2160p.MA.WEB-DL.DTS-HD.MA.5.1.DV.H.265-Kitsune</title>
+            <guid isPermaLink="true">https://example.com/search?guid=fd04440d6093409fad59b4a5164449b4</guid>
+            <link>https://api.example.com/api?t=get&amp;id=fd04440d6093409fad59b4a5164449b4&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=fd04440d6093409fad59b4a5164449b4</comments>
+            <pubDate>Tue, 17 Nov 2026 16:32:48 +0000</pubDate>
+            <category>Movies > UHD</category>
+            <description>The.Odyssey.2026.2160p.MA.WEB-DL.DTS-HD.MA.5.1.DV.H.265-Kitsune</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=fd04440d6093409fad59b4a5164449b4&amp;apikey=qwertyasdfgzxcvb" length="38859174000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2045"/>
+            <newznab:attr name="size" value="38859174000"/>
+            <newznab:attr name="guid" value="fd04440d6093409fad59b4a5164449b4"/>
+        </item>
+        <item>
+            <title>The Odyssey [2026] 2160p UHD Blu-ray [EN-TR] DTS-HD MA 5.1 HDR X265-TURG</title>
+            <guid isPermaLink="true">https://example.com/search?guid=d7c54efebb7946fea2362358e4e9e53b</guid>
+            <link>https://api.example.com/api?t=get&amp;id=d7c54efebb7946fea2362358e4e9e53b&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=d7c54efebb7946fea2362358e4e9e53b</comments>
+            <pubDate>Tue, 17 Nov 2026 16:24:39 +0000</pubDate>
+            <category>Movies > UHD</category>
+            <description>The Odyssey [2026] 2160p UHD Blu-ray [EN-TR] DTS-HD MA 5.1 HDR X265-TURG</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=d7c54efebb7946fea2362358e4e9e53b&amp;apikey=qwertyasdfgzxcvb" length="37145690000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2045"/>
+            <newznab:attr name="size" value="37145690000"/>
+            <newznab:attr name="guid" value="d7c54efebb7946fea2362358e4e9e53b"/>
+        </item>
+        <item>
+            <title>The Odyssey [2026] 1080P Blu-ray [EN-TR] DTS-HD MA 5.1 X264-TURG</title>
+            <guid isPermaLink="true">https://example.com/search?guid=0a3d783b7917418199f57fb6d810b315</guid>
+            <link>https://api.example.com/api?t=get&amp;id=0a3d783b7917418199f57fb6d810b315&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=0a3d783b7917418199f57fb6d810b315</comments>
+            <pubDate>Tue, 17 Nov 2026 16:23:08 +0000</pubDate>
+            <category>Movies > HD</category>
+            <description>The Odyssey [2026] 1080P Blu-ray [EN-TR] DTS-HD MA 5.1 X264-TURG</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=0a3d783b7917418199f57fb6d810b315&amp;apikey=qwertyasdfgzxcvb" length="24341693000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2040"/>
+            <newznab:attr name="size" value="24341693000"/>
+            <newznab:attr name="guid" value="0a3d783b7917418199f57fb6d810b315"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.2160p.MA.WEB-DL.DDP5.1.H.265.DUAL-BiOMA</title>
+            <guid isPermaLink="true">https://example.com/search?guid=5b9701e4e577403abc7e0e49a42e96e4</guid>
+            <link>https://api.example.com/api?t=get&amp;id=5b9701e4e577403abc7e0e49a42e96e4&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=5b9701e4e577403abc7e0e49a42e96e4</comments>
+            <pubDate>Tue, 17 Nov 2026 16:02:44 +0000</pubDate>
+            <category>Movies > UHD</category>
+            <description>The.Odyssey.2026.2160p.MA.WEB-DL.DDP5.1.H.265.DUAL-BiOMA</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=5b9701e4e577403abc7e0e49a42e96e4&amp;apikey=qwertyasdfgzxcvb" length="36275478000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2045"/>
+            <newznab:attr name="size" value="36275478000"/>
+            <newznab:attr name="guid" value="5b9701e4e577403abc7e0e49a42e96e4"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.2160p.MA.WEB-DL.DTS-HD.MA.5.1.H.265-Kitsune</title>
+            <guid isPermaLink="true">https://example.com/search?guid=12808ce7f4be4b0481fd7cda67adcee4</guid>
+            <link>https://api.example.com/api?t=get&amp;id=12808ce7f4be4b0481fd7cda67adcee4&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=12808ce7f4be4b0481fd7cda67adcee4</comments>
+            <pubDate>Tue, 17 Nov 2026 15:53:10 +0000</pubDate>
+            <category>Movies > UHD</category>
+            <description>The.Odyssey.2026.2160p.MA.WEB-DL.DTS-HD.MA.5.1.H.265-Kitsune</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=12808ce7f4be4b0481fd7cda67adcee4&amp;apikey=qwertyasdfgzxcvb" length="38878391000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2045"/>
+            <newznab:attr name="size" value="38878391000"/>
+            <newznab:attr name="guid" value="12808ce7f4be4b0481fd7cda67adcee4"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.2160p.MA.WEB-DL.DTS-HD.MA.5.1.DV.HDR.H.265-Kitsune</title>
+            <guid isPermaLink="true">https://example.com/search?guid=61e59ff19fc146c3bf6749eb76a14311</guid>
+            <link>https://api.example.com/api?t=get&amp;id=61e59ff19fc146c3bf6749eb76a14311&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=61e59ff19fc146c3bf6749eb76a14311</comments>
+            <pubDate>Tue, 17 Nov 2026 15:38:21 +0000</pubDate>
+            <category>Movies > UHD</category>
+            <description>The.Odyssey.2026.2160p.MA.WEB-DL.DTS-HD.MA.5.1.DV.HDR.H.265-Kitsune</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=61e59ff19fc146c3bf6749eb76a14311&amp;apikey=qwertyasdfgzxcvb" length="39119880000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2045"/>
+            <newznab:attr name="size" value="39119880000"/>
+            <newznab:attr name="guid" value="61e59ff19fc146c3bf6749eb76a14311"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.1080p.Blu-ray.Remux.AVC.DTS-HD.MA.5.1-CiNEPHiLES.Dual-ByJames</title>
+            <guid isPermaLink="true">https://example.com/search?guid=b3becc55fa194cb2be5cb34e2442cef8</guid>
+            <link>https://api.example.com/api?t=get&amp;id=b3becc55fa194cb2be5cb34e2442cef8&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=b3becc55fa194cb2be5cb34e2442cef8</comments>
+            <pubDate>Tue, 17 Nov 2026 14:55:59 +0000</pubDate>
+            <category>Movies > HD</category>
+            <description>The.Odyssey.2026.1080p.Blu-ray.Remux.AVC.DTS-HD.MA.5.1-CiNEPHiLES.Dual-ByJames</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=b3becc55fa194cb2be5cb34e2442cef8&amp;apikey=qwertyasdfgzxcvb" length="48187080000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2040"/>
+            <newznab:attr name="size" value="48187080000"/>
+            <newznab:attr name="guid" value="b3becc55fa194cb2be5cb34e2442cef8"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.BluRay.1080p.DDP.5.1.x264-hallowed.DUAL-C76</title>
+            <guid isPermaLink="true">https://example.com/search?guid=93840cbb06294d699104f46bb9dde7b4</guid>
+            <link>https://api.example.com/api?t=get&amp;id=93840cbb06294d699104f46bb9dde7b4&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=93840cbb06294d699104f46bb9dde7b4</comments>
+            <pubDate>Tue, 17 Nov 2026 12:39:17 +0000</pubDate>
+            <category>Movies > BluRay</category>
+            <description>The.Odyssey.2026.BluRay.1080p.DDP.5.1.x264-hallowed.DUAL-C76</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=93840cbb06294d699104f46bb9dde7b4&amp;apikey=qwertyasdfgzxcvb" length="15814610000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2050"/>
+            <newznab:attr name="size" value="15814610000"/>
+            <newznab:attr name="guid" value="93840cbb06294d699104f46bb9dde7b4"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.2160p.UHD.Blu-ray.Remux.HDR.HEVC.DTS-HD.MA.5.1-CiNEPHiLES.Dual-ByJames</title>
+            <guid isPermaLink="true">https://example.com/search?guid=02665d7cb501405f95801d3d2b9330c0</guid>
+            <link>https://api.example.com/api?t=get&amp;id=02665d7cb501405f95801d3d2b9330c0&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=02665d7cb501405f95801d3d2b9330c0</comments>
+            <pubDate>Tue, 17 Nov 2026 12:26:44 +0000</pubDate>
+            <category>Movies > UHD</category>
+            <description>The.Odyssey.2026.2160p.UHD.Blu-ray.Remux.HDR.HEVC.DTS-HD.MA.5.1-CiNEPHiLES.Dual-ByJames</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=02665d7cb501405f95801d3d2b9330c0&amp;apikey=qwertyasdfgzxcvb" length="96179941000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2045"/>
+            <newznab:attr name="size" value="96179941000"/>
+            <newznab:attr name="guid" value="02665d7cb501405f95801d3d2b9330c0"/>
+        </item>
+        <item>
+            <title>the.odyssey.2026.720p.web.h264-jff</title>
+            <guid isPermaLink="true">https://example.com/search?guid=90022180911c4e0ebe884a421009a16d</guid>
+            <link>https://api.example.com/api?t=get&amp;id=90022180911c4e0ebe884a421009a16d&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=90022180911c4e0ebe884a421009a16d</comments>
+            <pubDate>Tue, 17 Nov 2026 10:07:14 +0000</pubDate>
+            <category>Movies > HD</category>
+            <description>the.odyssey.2026.720p.web.h264-jff</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=90022180911c4e0ebe884a421009a16d&amp;apikey=qwertyasdfgzxcvb" length="10767189000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2040"/>
+            <newznab:attr name="size" value="10767189000"/>
+            <newznab:attr name="guid" value="90022180911c4e0ebe884a421009a16d"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.1080p.AMZN.WEB-DL.DUAL.DDP5.1.H.264-TURG</title>
+            <guid isPermaLink="true">https://example.com/search?guid=bdbfb6004ade4672a04bd0bdc85d20a9</guid>
+            <link>https://api.example.com/api?t=get&amp;id=bdbfb6004ade4672a04bd0bdc85d20a9&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=bdbfb6004ade4672a04bd0bdc85d20a9</comments>
+            <pubDate>Tue, 17 Nov 2026 09:47:57 +0000</pubDate>
+            <category>Movies > HD</category>
+            <description>The.Odyssey.2026.1080p.AMZN.WEB-DL.DUAL.DDP5.1.H.264-TURG</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=bdbfb6004ade4672a04bd0bdc85d20a9&amp;apikey=qwertyasdfgzxcvb" length="13427403000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2040"/>
+            <newznab:attr name="size" value="13427403000"/>
+            <newznab:attr name="guid" value="bdbfb6004ade4672a04bd0bdc85d20a9"/>
+        </item>
+        <item>
+            <title>the.odyssey.2026.720p.ma.web-dl.dts-hd.ma.5.1.h.264-chortle</title>
+            <guid isPermaLink="true">https://example.com/search?guid=7f9bffae57d343bfaaf8c4528fa06bcc</guid>
+            <link>https://api.example.com/api?t=get&amp;id=7f9bffae57d343bfaaf8c4528fa06bcc&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=7f9bffae57d343bfaaf8c4528fa06bcc</comments>
+            <pubDate>Tue, 17 Nov 2026 09:36:09 +0000</pubDate>
+            <category>Movies > HD</category>
+            <description>the.odyssey.2026.720p.ma.web-dl.dts-hd.ma.5.1.h.264-chortle</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=7f9bffae57d343bfaaf8c4528fa06bcc&amp;apikey=qwertyasdfgzxcvb" length="10732202000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2040"/>
+            <newznab:attr name="size" value="10732202000"/>
+            <newznab:attr name="guid" value="7f9bffae57d343bfaaf8c4528fa06bcc"/>
+        </item>
+        <item>
+            <title>the.odyssey.2026.720p.amzn.web-dl.ddp5.1.h265-kyogo</title>
+            <guid isPermaLink="true">https://example.com/search?guid=95cbcda55dbe4f609bb4fea43fe70e8e</guid>
+            <link>https://api.example.com/api?t=get&amp;id=95cbcda55dbe4f609bb4fea43fe70e8e&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=95cbcda55dbe4f609bb4fea43fe70e8e</comments>
+            <pubDate>Tue, 17 Nov 2026 08:35:58 +0000</pubDate>
+            <category>Movies > HD</category>
+            <description>the.odyssey.2026.720p.amzn.web-dl.ddp5.1.h265-kyogo</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=95cbcda55dbe4f609bb4fea43fe70e8e&amp;apikey=qwertyasdfgzxcvb" length="3148441000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2040"/>
+            <newznab:attr name="size" value="3148441000"/>
+            <newznab:attr name="guid" value="95cbcda55dbe4f609bb4fea43fe70e8e"/>
+        </item>
+        <item>
+            <title>the.odyssey.2026.1080p.amzn.web-dl.ddp5.1.h.264-kyogo</title>
+            <guid isPermaLink="true">https://example.com/search?guid=b7bf89ef71c04e539e351d6e6b950733</guid>
+            <link>https://api.example.com/api?t=get&amp;id=b7bf89ef71c04e539e351d6e6b950733&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=b7bf89ef71c04e539e351d6e6b950733</comments>
+            <pubDate>Tue, 17 Nov 2026 08:34:19 +0000</pubDate>
+            <category>Movies > HD</category>
+            <description>the.odyssey.2026.1080p.amzn.web-dl.ddp5.1.h.264-kyogo</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=b7bf89ef71c04e539e351d6e6b950733&amp;apikey=qwertyasdfgzxcvb" length="10513912000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2040"/>
+            <newznab:attr name="size" value="10513912000"/>
+            <newznab:attr name="guid" value="b7bf89ef71c04e539e351d6e6b950733"/>
+        </item>
+        <item>
+            <title>the.odyssey.2026.720p.amzn.web-dl.ddp5.1.h264-kyogo</title>
+            <guid isPermaLink="true">https://example.com/search?guid=8dd7d876b822463184e20e5d768dec2f</guid>
+            <link>https://api.example.com/api?t=get&amp;id=8dd7d876b822463184e20e5d768dec2f&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=8dd7d876b822463184e20e5d768dec2f</comments>
+            <pubDate>Tue, 17 Nov 2026 08:29:41 +0000</pubDate>
+            <category>Movies > HD</category>
+            <description>the.odyssey.2026.720p.amzn.web-dl.ddp5.1.h264-kyogo</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=8dd7d876b822463184e20e5d768dec2f&amp;apikey=qwertyasdfgzxcvb" length="4563588000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2040"/>
+            <newznab:attr name="size" value="4563588000"/>
+            <newznab:attr name="guid" value="8dd7d876b822463184e20e5d768dec2f"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.2160p.MA.WEB-DL.DDP5.1.H.265-DUDU</title>
+            <guid isPermaLink="true">https://example.com/search?guid=cd1ee5a5735049a9a0082e10c4d4543e</guid>
+            <link>https://api.example.com/api?t=get&amp;id=cd1ee5a5735049a9a0082e10c4d4543e&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=cd1ee5a5735049a9a0082e10c4d4543e</comments>
+            <pubDate>Tue, 17 Nov 2026 07:41:05 +0000</pubDate>
+            <category>Movies > UHD</category>
+            <description>The.Odyssey.2026.2160p.MA.WEB-DL.DDP5.1.H.265-DUDU</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=cd1ee5a5735049a9a0082e10c4d4543e&amp;apikey=qwertyasdfgzxcvb" length="33815140000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2045"/>
+            <newznab:attr name="size" value="33815140000"/>
+            <newznab:attr name="guid" value="cd1ee5a5735049a9a0082e10c4d4543e"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.720p.AMZN.WEB-DL.DUAL.DDP5.1.H.265-KyoGo</title>
+            <guid isPermaLink="true">https://example.com/search?guid=5c0c59974e3c472ebfcfdbe14e26e8c9</guid>
+            <link>https://api.example.com/api?t=get&amp;id=5c0c59974e3c472ebfcfdbe14e26e8c9&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=5c0c59974e3c472ebfcfdbe14e26e8c9</comments>
+            <pubDate>Tue, 17 Nov 2026 06:59:20 +0000</pubDate>
+            <category>Movies > Foreign</category>
+            <description>The.Odyssey.2026.720p.AMZN.WEB-DL.DUAL.DDP5.1.H.265-KyoGo</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=5c0c59974e3c472ebfcfdbe14e26e8c9&amp;apikey=qwertyasdfgzxcvb" length="3471592000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2010"/>
+            <newznab:attr name="size" value="3471592000"/>
+            <newznab:attr name="guid" value="5c0c59974e3c472ebfcfdbe14e26e8c9"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.2160p.iT.WEB-DL.DDP5.1.DV.HDR.H.265.DUAL-C76</title>
+            <guid isPermaLink="true">https://example.com/search?guid=fcc4f96e3a174acf8df20fbd9eaa1953</guid>
+            <link>https://api.example.com/api?t=get&amp;id=fcc4f96e3a174acf8df20fbd9eaa1953&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=fcc4f96e3a174acf8df20fbd9eaa1953</comments>
+            <pubDate>Tue, 17 Nov 2026 06:58:59 +0000</pubDate>
+            <category>Movies > UHD</category>
+            <description>The.Odyssey.2026.2160p.iT.WEB-DL.DDP5.1.DV.HDR.H.265.DUAL-C76</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=fcc4f96e3a174acf8df20fbd9eaa1953&amp;apikey=qwertyasdfgzxcvb" length="36061778000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2045"/>
+            <newznab:attr name="size" value="36061778000"/>
+            <newznab:attr name="guid" value="fcc4f96e3a174acf8df20fbd9eaa1953"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.720p.AMZN.WEB-DL.DUAL.DDP5.1.H.264-KyoGo</title>
+            <guid isPermaLink="true">https://example.com/search?guid=097218b28efc472fada2192568285487</guid>
+            <link>https://api.example.com/api?t=get&amp;id=097218b28efc472fada2192568285487&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=097218b28efc472fada2192568285487</comments>
+            <pubDate>Tue, 17 Nov 2026 06:24:42 +0000</pubDate>
+            <category>Movies > Foreign</category>
+            <description>The.Odyssey.2026.720p.AMZN.WEB-DL.DUAL.DDP5.1.H.264-KyoGo</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=097218b28efc472fada2192568285487&amp;apikey=qwertyasdfgzxcvb" length="4874246000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2010"/>
+            <newznab:attr name="size" value="4874246000"/>
+            <newznab:attr name="guid" value="097218b28efc472fada2192568285487"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.1080p.AMZN.WEB-DL.DUAL.DDP5.1.H.264-KyoGo</title>
+            <guid isPermaLink="true">https://example.com/search?guid=7bc6e9600b4e4917b35033ce32bfb972</guid>
+            <link>https://api.example.com/api?t=get&amp;id=7bc6e9600b4e4917b35033ce32bfb972&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=7bc6e9600b4e4917b35033ce32bfb972</comments>
+            <pubDate>Tue, 17 Nov 2026 05:50:00 +0000</pubDate>
+            <category>Movies > Foreign</category>
+            <description>The.Odyssey.2026.1080p.AMZN.WEB-DL.DUAL.DDP5.1.H.264-KyoGo</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=7bc6e9600b4e4917b35033ce32bfb972&amp;apikey=qwertyasdfgzxcvb" length="11432257000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2010"/>
+            <newznab:attr name="size" value="11432257000"/>
+            <newznab:attr name="guid" value="7bc6e9600b4e4917b35033ce32bfb972"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.2160p.BluRay.AAC5.1.SDR.x265-LAMA</title>
+            <guid isPermaLink="true">https://example.com/search?guid=a90f6fc44b794a289c598d65f10c25b2</guid>
+            <link>https://api.example.com/api?t=get&amp;id=a90f6fc44b794a289c598d65f10c25b2&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=a90f6fc44b794a289c598d65f10c25b2</comments>
+            <pubDate>Tue, 17 Nov 2026 05:34:49 +0000</pubDate>
+            <category>Movies > UHD</category>
+            <description>The.Odyssey.2026.2160p.BluRay.AAC5.1.SDR.x265-LAMA</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=a90f6fc44b794a289c598d65f10c25b2&amp;apikey=qwertyasdfgzxcvb" length="8834578000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2045"/>
+            <newznab:attr name="size" value="8834578000"/>
+            <newznab:attr name="guid" value="a90f6fc44b794a289c598d65f10c25b2"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.1080p.AMZN.WEB-DL.DDP5.1.H.264.DUAL-C76</title>
+            <guid isPermaLink="true">https://example.com/search?guid=bcb0fac0956c4aa0bceb1ccf982953b2</guid>
+            <link>https://api.example.com/api?t=get&amp;id=bcb0fac0956c4aa0bceb1ccf982953b2&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=bcb0fac0956c4aa0bceb1ccf982953b2</comments>
+            <pubDate>Tue, 17 Nov 2026 05:29:16 +0000</pubDate>
+            <category>Movies > HD</category>
+            <description>The.Odyssey.2026.1080p.AMZN.WEB-DL.DDP5.1.H.264.DUAL-C76</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=bcb0fac0956c4aa0bceb1ccf982953b2&amp;apikey=qwertyasdfgzxcvb" length="11709595000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2040"/>
+            <newznab:attr name="size" value="11709595000"/>
+            <newznab:attr name="guid" value="bcb0fac0956c4aa0bceb1ccf982953b2"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.2160p.BluRay.AAC5.1.SDR.x265-LAMA</title>
+            <guid isPermaLink="true">https://example.com/search?guid=369046d62f9047f5bf2dc8bfe03ff54d</guid>
+            <link>https://api.example.com/api?t=get&amp;id=369046d62f9047f5bf2dc8bfe03ff54d&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=369046d62f9047f5bf2dc8bfe03ff54d</comments>
+            <pubDate>Mon, 16 Nov 2026 19:07:06 +0000</pubDate>
+            <category>Movies > UHD</category>
+            <description>The.Odyssey.2026.2160p.BluRay.AAC5.1.SDR.x265-LAMA</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=369046d62f9047f5bf2dc8bfe03ff54d&amp;apikey=qwertyasdfgzxcvb" length="8834365000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2045"/>
+            <newznab:attr name="size" value="8834365000"/>
+            <newznab:attr name="guid" value="369046d62f9047f5bf2dc8bfe03ff54d"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.2160p.DTS-HD.MA.5.1.HDR10.x265.10bit-MarkII</title>
+            <guid isPermaLink="true">https://example.com/search?guid=52130a22c23b43de8f7a08bf648f98d5</guid>
+            <link>https://api.example.com/api?t=get&amp;id=52130a22c23b43de8f7a08bf648f98d5&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=52130a22c23b43de8f7a08bf648f98d5</comments>
+            <pubDate>Fri, 13 Nov 2026 17:45:11 +0000</pubDate>
+            <category>Movies > UHD</category>
+            <description>The.Odyssey.2026.2160p.DTS-HD.MA.5.1.HDR10.x265.10bit-MarkII</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=52130a22c23b43de8f7a08bf648f98d5&amp;apikey=qwertyasdfgzxcvb" length="9149141000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2045"/>
+            <newznab:attr name="size" value="9149141000"/>
+            <newznab:attr name="guid" value="52130a22c23b43de8f7a08bf648f98d5"/>
+        </item>
+        <item>
+            <title>The Odyssey [2026] 2160p UHD Blu-ray [EN-TRSub] DTS-HD MA 5.1 HDR X265-TURG</title>
+            <guid isPermaLink="true">https://example.com/search?guid=1394866d5dd4468fb43da7164aeca20f</guid>
+            <link>https://api.example.com/api?t=get&amp;id=1394866d5dd4468fb43da7164aeca20f&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=1394866d5dd4468fb43da7164aeca20f</comments>
+            <pubDate>Thu, 12 Nov 2026 16:37:49 +0000</pubDate>
+            <category>Movies > UHD</category>
+            <description>The Odyssey [2026] 2160p UHD Blu-ray [EN-TRSub] DTS-HD MA 5.1 HDR X265-TURG</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=1394866d5dd4468fb43da7164aeca20f&amp;apikey=qwertyasdfgzxcvb" length="36089447000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2045"/>
+            <newznab:attr name="size" value="36089447000"/>
+            <newznab:attr name="guid" value="1394866d5dd4468fb43da7164aeca20f"/>
+        </item>
+        <item>
+            <title>The.Odyssey.Special.Features.2026.2160p.HDR.ITA-ENG.BluRay.x265.AAC-V3SP4EV3R</title>
+            <guid isPermaLink="true">https://example.com/search?guid=bdbf4420422d4d93a72fa9fac9a6aef0</guid>
+            <link>https://api.example.com/api?t=get&amp;id=bdbf4420422d4d93a72fa9fac9a6aef0&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=bdbf4420422d4d93a72fa9fac9a6aef0</comments>
+            <pubDate>Thu, 12 Nov 2026 02:16:48 +0000</pubDate>
+            <category>Movies > UHD</category>
+            <description>The.Odyssey.Special.Features.2026.2160p.HDR.ITA-ENG.BluRay.x265.AAC-V3SP4EV3R</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=bdbf4420422d4d93a72fa9fac9a6aef0&amp;apikey=qwertyasdfgzxcvb" length="3144905000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2045"/>
+            <newznab:attr name="size" value="3144905000"/>
+            <newznab:attr name="guid" value="bdbf4420422d4d93a72fa9fac9a6aef0"/>
+        </item>
+        <item>
+            <title>the.odyssey.2026.2160p.4k.bluray.x265.10bit.aac5.1-yts.gg-yts.bz</title>
+            <guid isPermaLink="true">https://example.com/search?guid=61cc2421566f45d5b1ca2b598bfedf4e</guid>
+            <link>https://api.example.com/api?t=get&amp;id=61cc2421566f45d5b1ca2b598bfedf4e&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=61cc2421566f45d5b1ca2b598bfedf4e</comments>
+            <pubDate>Wed, 11 Nov 2026 11:06:33 +0000</pubDate>
+            <category>Movies > UHD</category>
+            <description>the.odyssey.2026.2160p.4k.bluray.x265.10bit.aac5.1-yts.gg-yts.bz</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=61cc2421566f45d5b1ca2b598bfedf4e&amp;apikey=qwertyasdfgzxcvb" length="8834344000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2045"/>
+            <newznab:attr name="size" value="8834344000"/>
+            <newznab:attr name="guid" value="61cc2421566f45d5b1ca2b598bfedf4e"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.2160p.HDR.ITA-ENG.BluRay.x265.AAC-V3SP4EV3R</title>
+            <guid isPermaLink="true">https://example.com/search?guid=9807166b97184d40893fbbbc90110a48</guid>
+            <link>https://api.example.com/api?t=get&amp;id=9807166b97184d40893fbbbc90110a48&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=9807166b97184d40893fbbbc90110a48</comments>
+            <pubDate>Wed, 11 Nov 2026 10:47:42 +0000</pubDate>
+            <category>Movies > UHD</category>
+            <description>The.Odyssey.2026.2160p.HDR.ITA-ENG.BluRay.x265.AAC-V3SP4EV3R</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=9807166b97184d40893fbbbc90110a48&amp;apikey=qwertyasdfgzxcvb" length="8067532000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2045"/>
+            <newznab:attr name="size" value="8067532000"/>
+            <newznab:attr name="guid" value="9807166b97184d40893fbbbc90110a48"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.1080p.BluRay.x264-KNiVES</title>
+            <guid isPermaLink="true">https://example.com/search?guid=91bb3cfec04144d59dca6f403dfeb453</guid>
+            <link>https://api.example.com/api?t=get&amp;id=91bb3cfec04144d59dca6f403dfeb453&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=91bb3cfec04144d59dca6f403dfeb453</comments>
+            <pubDate>Wed, 11 Nov 2026 02:40:06 +0000</pubDate>
+            <category>Movies > BluRay</category>
+            <description>The.Odyssey.2026.1080p.BluRay.x264-KNiVES</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=91bb3cfec04144d59dca6f403dfeb453&amp;apikey=qwertyasdfgzxcvb" length="28289147000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2050"/>
+            <newznab:attr name="size" value="28289147000"/>
+            <newznab:attr name="guid" value="91bb3cfec04144d59dca6f403dfeb453"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.720p.BluRay.x264-KNiVES</title>
+            <guid isPermaLink="true">https://example.com/search?guid=ede9b9e90a4c4031a6088401d5b1aa25</guid>
+            <link>https://api.example.com/api?t=get&amp;id=ede9b9e90a4c4031a6088401d5b1aa25&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=ede9b9e90a4c4031a6088401d5b1aa25</comments>
+            <pubDate>Wed, 11 Nov 2026 02:12:45 +0000</pubDate>
+            <category>Movies > BluRay</category>
+            <description>The.Odyssey.2026.720p.BluRay.x264-KNiVES</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=ede9b9e90a4c4031a6088401d5b1aa25&amp;apikey=qwertyasdfgzxcvb" length="12111342000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2050"/>
+            <newznab:attr name="size" value="12111342000"/>
+            <newznab:attr name="guid" value="ede9b9e90a4c4031a6088401d5b1aa25"/>
+        </item>
+        <item>
+            <title>The.Odyssey.[2026].2160p.4K.BluRay.5.1-LAMA</title>
+            <guid isPermaLink="true">https://example.com/search?guid=271b8ccfffbb405d941f57f7f0087e1f</guid>
+            <link>https://api.example.com/api?t=get&amp;id=271b8ccfffbb405d941f57f7f0087e1f&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=271b8ccfffbb405d941f57f7f0087e1f</comments>
+            <pubDate>Wed, 11 Nov 2026 01:20:49 +0000</pubDate>
+            <category>Movies > UHD</category>
+            <description>The.Odyssey.[2026].2160p.4K.BluRay.5.1-LAMA</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=271b8ccfffbb405d941f57f7f0087e1f&amp;apikey=qwertyasdfgzxcvb" length="8834578000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2045"/>
+            <newznab:attr name="size" value="8834578000"/>
+            <newznab:attr name="guid" value="271b8ccfffbb405d941f57f7f0087e1f"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.1080p.ITA-ENG.BluRay.x265.AAC-V3SP4EV3R</title>
+            <guid isPermaLink="true">https://example.com/search?guid=d471ec3845e04b80810b9d800d50afe5</guid>
+            <link>https://api.example.com/api?t=get&amp;id=d471ec3845e04b80810b9d800d50afe5&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=d471ec3845e04b80810b9d800d50afe5</comments>
+            <pubDate>Tue, 10 Nov 2026 23:02:42 +0000</pubDate>
+            <category>Movies > BluRay</category>
+            <description>The.Odyssey.2026.1080p.ITA-ENG.BluRay.x265.AAC-V3SP4EV3R</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=d471ec3845e04b80810b9d800d50afe5&amp;apikey=qwertyasdfgzxcvb" length="3957739000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2050"/>
+            <newznab:attr name="size" value="3957739000"/>
+            <newznab:attr name="guid" value="d471ec3845e04b80810b9d800d50afe5"/>
+        </item>
+        <item>
+            <title>The Odyssey [2026] 1080P Blu-ray [EN-TRSub] DTS-HD MA 5.1 X264-TURG</title>
+            <guid isPermaLink="true">https://example.com/search?guid=6fa994721d6a43b8a276013a755a36fa</guid>
+            <link>https://api.example.com/api?t=get&amp;id=6fa994721d6a43b8a276013a755a36fa&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=6fa994721d6a43b8a276013a755a36fa</comments>
+            <pubDate>Tue, 10 Nov 2026 16:23:23 +0000</pubDate>
+            <category>Movies > HD</category>
+            <description>The Odyssey [2026] 1080P Blu-ray [EN-TRSub] DTS-HD MA 5.1 X264-TURG</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=6fa994721d6a43b8a276013a755a36fa&amp;apikey=qwertyasdfgzxcvb" length="23311237000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2040"/>
+            <newznab:attr name="size" value="23311237000"/>
+            <newznab:attr name="guid" value="6fa994721d6a43b8a276013a755a36fa"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.2160p.BluRay.x265.HDR.DDP.5.1.English-DarQ-HONE</title>
+            <guid isPermaLink="true">https://example.com/search?guid=c99e4305c9fc4b6ba6aa7fb8e7d22000</guid>
+            <link>https://api.example.com/api?t=get&amp;id=c99e4305c9fc4b6ba6aa7fb8e7d22000&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=c99e4305c9fc4b6ba6aa7fb8e7d22000</comments>
+            <pubDate>Tue, 10 Nov 2026 13:38:33 +0000</pubDate>
+            <category>Movies > UHD</category>
+            <description>The.Odyssey.2026.2160p.BluRay.x265.HDR.DDP.5.1.English-DarQ-HONE</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=c99e4305c9fc4b6ba6aa7fb8e7d22000&amp;apikey=qwertyasdfgzxcvb" length="33090195000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2045"/>
+            <newznab:attr name="size" value="33090195000"/>
+            <newznab:attr name="guid" value="c99e4305c9fc4b6ba6aa7fb8e7d22000"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.2160p.BluRay.x265.HDR.DDP.5.1.English-DarQ-HONE</title>
+            <guid isPermaLink="true">https://example.com/search?guid=cd4e7c5d33c14645a683a1c49f94bcfc</guid>
+            <link>https://api.example.com/api?t=get&amp;id=cd4e7c5d33c14645a683a1c49f94bcfc&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=cd4e7c5d33c14645a683a1c49f94bcfc</comments>
+            <pubDate>Tue, 10 Nov 2026 12:47:49 +0000</pubDate>
+            <category>Movies > UHD</category>
+            <description>The.Odyssey.2026.2160p.BluRay.x265.HDR.DDP.5.1.English-DarQ-HONE</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=cd4e7c5d33c14645a683a1c49f94bcfc&amp;apikey=qwertyasdfgzxcvb" length="33090196000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2045"/>
+            <newznab:attr name="size" value="33090196000"/>
+            <newznab:attr name="guid" value="cd4e7c5d33c14645a683a1c49f94bcfc"/>
+        </item>
+        <item>
+            <title>The.Odyssey.[2026].[2160p.BluRay.x265.HDR.DDP.5.1.English-DarQ.HONE]</title>
+            <guid isPermaLink="true">https://example.com/search?guid=ef000facf72a4501a165335f45073e5e</guid>
+            <link>https://api.example.com/api?t=get&amp;id=ef000facf72a4501a165335f45073e5e&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=ef000facf72a4501a165335f45073e5e</comments>
+            <pubDate>Tue, 10 Nov 2026 10:49:52 +0000</pubDate>
+            <category>Movies > UHD</category>
+            <description>The.Odyssey.[2026].[2160p.BluRay.x265.HDR.DDP.5.1.English-DarQ.HONE]</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=ef000facf72a4501a165335f45073e5e&amp;apikey=qwertyasdfgzxcvb" length="33090541000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2045"/>
+            <newznab:attr name="size" value="33090541000"/>
+            <newznab:attr name="guid" value="ef000facf72a4501a165335f45073e5e"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.iNTERNAL.UHD.BluRay.2160p.DTS-HD.MA.5.1.HDR10.x265-SPx</title>
+            <guid isPermaLink="true">https://example.com/search?guid=d37acbf1189b424884fe77522f635073</guid>
+            <link>https://api.example.com/api?t=get&amp;id=d37acbf1189b424884fe77522f635073&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=d37acbf1189b424884fe77522f635073</comments>
+            <pubDate>Mon, 09 Nov 2026 16:53:59 +0000</pubDate>
+            <category>Movies > UHD</category>
+            <description>The.Odyssey.2026.iNTERNAL.UHD.BluRay.2160p.DTS-HD.MA.5.1.HDR10.x265-SPx</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=d37acbf1189b424884fe77522f635073&amp;apikey=qwertyasdfgzxcvb" length="38744852000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2045"/>
+            <newznab:attr name="size" value="38744852000"/>
+            <newznab:attr name="guid" value="d37acbf1189b424884fe77522f635073"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.iNTERNAL.BluRay.2160p.UHD.MULTi.REMUX.HEVC.10bit.HDR.DTS-HD.MA.5.1-Aisha</title>
+            <guid isPermaLink="true">https://example.com/search?guid=d636de1f90cc49c0b263b37ce73f19f4</guid>
+            <link>https://api.example.com/api?t=get&amp;id=d636de1f90cc49c0b263b37ce73f19f4&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=d636de1f90cc49c0b263b37ce73f19f4</comments>
+            <pubDate>Mon, 09 Nov 2026 15:46:46 +0000</pubDate>
+            <category>Movies > UHD</category>
+            <description>The.Odyssey.2026.iNTERNAL.BluRay.2160p.UHD.MULTi.REMUX.HEVC.10bit.HDR.DTS-HD.MA.5.1-Aisha</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=d636de1f90cc49c0b263b37ce73f19f4&amp;apikey=qwertyasdfgzxcvb" length="111783346000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2045"/>
+            <newznab:attr name="size" value="111783346000"/>
+            <newznab:attr name="guid" value="d636de1f90cc49c0b263b37ce73f19f4"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.1080p.BluRray.Multi.DTS-HD.MA.5.1.Eng.x264-KIN</title>
+            <guid isPermaLink="true">https://example.com/search?guid=376524fa423742be8e0d25ac9751a3c5</guid>
+            <link>https://api.example.com/api?t=get&amp;id=376524fa423742be8e0d25ac9751a3c5&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=376524fa423742be8e0d25ac9751a3c5</comments>
+            <pubDate>Mon, 09 Nov 2026 10:10:40 +0000</pubDate>
+            <category>Movies > HD</category>
+            <description>The.Odyssey.2026.1080p.BluRray.Multi.DTS-HD.MA.5.1.Eng.x264-KIN</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=376524fa423742be8e0d25ac9751a3c5&amp;apikey=qwertyasdfgzxcvb" length="29102859000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2040"/>
+            <newznab:attr name="size" value="29102859000"/>
+            <newznab:attr name="guid" value="376524fa423742be8e0d25ac9751a3c5"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.1080p.UHD.BluRay.DTS-HD.MA.5.1.HDR.x265-CAPTCHA</title>
+            <guid isPermaLink="true">https://example.com/search?guid=359cd79438554d5c936d84034e957d4c</guid>
+            <link>https://api.example.com/api?t=get&amp;id=359cd79438554d5c936d84034e957d4c&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=359cd79438554d5c936d84034e957d4c</comments>
+            <pubDate>Mon, 09 Nov 2026 07:09:27 +0000</pubDate>
+            <category>Movies > BluRay</category>
+            <description>The.Odyssey.2026.1080p.UHD.BluRay.DTS-HD.MA.5.1.HDR.x265-CAPTCHA</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=359cd79438554d5c936d84034e957d4c&amp;apikey=qwertyasdfgzxcvb" length="11681788000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2050"/>
+            <newznab:attr name="size" value="11681788000"/>
+            <newznab:attr name="guid" value="359cd79438554d5c936d84034e957d4c"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.2160p.UHD.BluRay.DTS-HD.MA.5.1.HDR.x265-TRUNKS</title>
+            <guid isPermaLink="true">https://example.com/search?guid=0efd2a691c0642ebb7a99a2a21ab8766</guid>
+            <link>https://api.example.com/api?t=get&amp;id=0efd2a691c0642ebb7a99a2a21ab8766&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=0efd2a691c0642ebb7a99a2a21ab8766</comments>
+            <pubDate>Sun, 08 Nov 2026 14:09:24 +0000</pubDate>
+            <category>Movies > UHD</category>
+            <description>The.Odyssey.2026.2160p.UHD.BluRay.DTS-HD.MA.5.1.HDR.x265-TRUNKS</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=0efd2a691c0642ebb7a99a2a21ab8766&amp;apikey=qwertyasdfgzxcvb" length="44312378000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2045"/>
+            <newznab:attr name="size" value="44312378000"/>
+            <newznab:attr name="guid" value="0efd2a691c0642ebb7a99a2a21ab8766"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.2160p.10bit.HDR.BluRay.DTS-HD.MA.x265.HEVC-PSA</title>
+            <guid isPermaLink="true">https://example.com/search?guid=49fa8acbe0a846a4ac39a6ef41e9541a</guid>
+            <link>https://api.example.com/api?t=get&amp;id=49fa8acbe0a846a4ac39a6ef41e9541a&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=49fa8acbe0a846a4ac39a6ef41e9541a</comments>
+            <pubDate>Sun, 08 Nov 2026 12:43:41 +0000</pubDate>
+            <category>Movies > UHD</category>
+            <description>The.Odyssey.2026.2160p.10bit.HDR.BluRay.DTS-HD.MA.x265.HEVC-PSA</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=49fa8acbe0a846a4ac39a6ef41e9541a&amp;apikey=qwertyasdfgzxcvb" length="11010104000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2045"/>
+            <newznab:attr name="size" value="11010104000"/>
+            <newznab:attr name="guid" value="49fa8acbe0a846a4ac39a6ef41e9541a"/>
+        </item>
+        <item>
+            <title>The.Odyssey.[2026].[1080p.BluRay.x265.SDR.DDP.5.1.English-DarQ.HONE]</title>
+            <guid isPermaLink="true">https://example.com/search?guid=1d417274c07f4675bca952c1116d2f5c</guid>
+            <link>https://api.example.com/api?t=get&amp;id=1d417274c07f4675bca952c1116d2f5c&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=1d417274c07f4675bca952c1116d2f5c</comments>
+            <pubDate>Sun, 08 Nov 2026 10:57:12 +0000</pubDate>
+            <category>Movies > BluRay</category>
+            <description>The.Odyssey.[2026].[1080p.BluRay.x265.SDR.DDP.5.1.English-DarQ.HONE]</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=1d417274c07f4675bca952c1116d2f5c&amp;apikey=qwertyasdfgzxcvb" length="12323647000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2050"/>
+            <newznab:attr name="size" value="12323647000"/>
+            <newznab:attr name="guid" value="1d417274c07f4675bca952c1116d2f5c"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.UHD.BluRay.2160p.DDP.5.1.HDR.x265-hallowed</title>
+            <guid isPermaLink="true">https://example.com/search?guid=4bfa7826acd143a994ce1a4543bd1827</guid>
+            <link>https://api.example.com/api?t=get&amp;id=4bfa7826acd143a994ce1a4543bd1827&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=4bfa7826acd143a994ce1a4543bd1827</comments>
+            <pubDate>Sun, 08 Nov 2026 10:56:03 +0000</pubDate>
+            <category>Movies > UHD</category>
+            <description>The.Odyssey.2026.UHD.BluRay.2160p.DDP.5.1.HDR.x265-hallowed</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=4bfa7826acd143a994ce1a4543bd1827&amp;apikey=qwertyasdfgzxcvb" length="29968570000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2045"/>
+            <newznab:attr name="size" value="29968570000"/>
+            <newznab:attr name="guid" value="4bfa7826acd143a994ce1a4543bd1827"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.2160p.UHD.BDRip.HEVC.10bit.HDR.DTS-HD.MA.5.1-MUSHR00M</title>
+            <guid isPermaLink="true">https://example.com/search?guid=f542842a7d444d169fa7850c9b2e135e</guid>
+            <link>https://api.example.com/api?t=get&amp;id=f542842a7d444d169fa7850c9b2e135e&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=f542842a7d444d169fa7850c9b2e135e</comments>
+            <pubDate>Sun, 08 Nov 2026 10:26:22 +0000</pubDate>
+            <category>Movies > UHD</category>
+            <description>The.Odyssey.2026.2160p.UHD.BDRip.HEVC.10bit.HDR.DTS-HD.MA.5.1-MUSHR00M</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=f542842a7d444d169fa7850c9b2e135e&amp;apikey=qwertyasdfgzxcvb" length="38091811000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2045"/>
+            <newznab:attr name="size" value="38091811000"/>
+            <newznab:attr name="guid" value="f542842a7d444d169fa7850c9b2e135e"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.1080p.Blu-ray.Remux.AVC.DTS-HD.MA.5.1-CiNEPHiLES</title>
+            <guid isPermaLink="true">https://example.com/search?guid=5cd6735d96024536ace1fae65c64db27</guid>
+            <link>https://api.example.com/api?t=get&amp;id=5cd6735d96024536ace1fae65c64db27&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=5cd6735d96024536ace1fae65c64db27</comments>
+            <pubDate>Sun, 08 Nov 2026 08:48:30 +0000</pubDate>
+            <category>Movies > HD</category>
+            <description>The.Odyssey.2026.1080p.Blu-ray.Remux.AVC.DTS-HD.MA.5.1-CiNEPHiLES</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=5cd6735d96024536ace1fae65c64db27&amp;apikey=qwertyasdfgzxcvb" length="47355901000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2040"/>
+            <newznab:attr name="size" value="47355901000"/>
+            <newznab:attr name="guid" value="5cd6735d96024536ace1fae65c64db27"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.1080p.BluRay.REMUX.MULTi-Ben.The.Men</title>
+            <guid isPermaLink="true">https://example.com/search?guid=8c8ac0cffb9142fabc8b5d72ded6f18c</guid>
+            <link>https://api.example.com/api?t=get&amp;id=8c8ac0cffb9142fabc8b5d72ded6f18c&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=8c8ac0cffb9142fabc8b5d72ded6f18c</comments>
+            <pubDate>Sun, 08 Nov 2026 07:24:46 +0000</pubDate>
+            <category>Movies > BluRay</category>
+            <description>The.Odyssey.2026.1080p.BluRay.REMUX.MULTi-Ben.The.Men</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=8c8ac0cffb9142fabc8b5d72ded6f18c&amp;apikey=qwertyasdfgzxcvb" length="59733515000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2050"/>
+            <newznab:attr name="size" value="59733515000"/>
+            <newznab:attr name="guid" value="8c8ac0cffb9142fabc8b5d72ded6f18c"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.2160p.UHD.BluRay.Remux.HDR.MULTi-Ben.The.Men</title>
+            <guid isPermaLink="true">https://example.com/search?guid=1bf61d9d406a4e1281a9f97560f36528</guid>
+            <link>https://api.example.com/api?t=get&amp;id=1bf61d9d406a4e1281a9f97560f36528&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=1bf61d9d406a4e1281a9f97560f36528</comments>
+            <pubDate>Sun, 08 Nov 2026 04:34:56 +0000</pubDate>
+            <category>Movies > UHD</category>
+            <description>The.Odyssey.2026.2160p.UHD.BluRay.Remux.HDR.MULTi-Ben.The.Men</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=1bf61d9d406a4e1281a9f97560f36528&amp;apikey=qwertyasdfgzxcvb" length="114757158000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2045"/>
+            <newznab:attr name="size" value="114757158000"/>
+            <newznab:attr name="guid" value="1bf61d9d406a4e1281a9f97560f36528"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.UHD.BluRay.1080p.DDP.5.1.HDR10.x265-SM737</title>
+            <guid isPermaLink="true">https://example.com/search?guid=5fbb9fbf697d4d18920e40288ac0f00d</guid>
+            <link>https://api.example.com/api?t=get&amp;id=5fbb9fbf697d4d18920e40288ac0f00d&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=5fbb9fbf697d4d18920e40288ac0f00d</comments>
+            <pubDate>Sun, 08 Nov 2026 03:03:24 +0000</pubDate>
+            <category>Movies > HD</category>
+            <description>The.Odyssey.2026.UHD.BluRay.1080p.DDP.5.1.HDR10.x265-SM737</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=5fbb9fbf697d4d18920e40288ac0f00d&amp;apikey=qwertyasdfgzxcvb" length="19027415000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2040"/>
+            <newznab:attr name="size" value="19027415000"/>
+            <newznab:attr name="guid" value="5fbb9fbf697d4d18920e40288ac0f00d"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.1080p.Bluray.10bit.DDP5.1.x265-NeoNoir</title>
+            <guid isPermaLink="true">https://example.com/search?guid=b277ddaf818a4fac9e6cfe278d047e46</guid>
+            <link>https://api.example.com/api?t=get&amp;id=b277ddaf818a4fac9e6cfe278d047e46&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=b277ddaf818a4fac9e6cfe278d047e46</comments>
+            <pubDate>Sun, 08 Nov 2026 01:08:55 +0000</pubDate>
+            <category>Movies > BluRay</category>
+            <description>The.Odyssey.2026.1080p.Bluray.10bit.DDP5.1.x265-NeoNoir</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=b277ddaf818a4fac9e6cfe278d047e46&amp;apikey=qwertyasdfgzxcvb" length="4561487000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2050"/>
+            <newznab:attr name="size" value="4561487000"/>
+            <newznab:attr name="guid" value="b277ddaf818a4fac9e6cfe278d047e46"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.2160p.UHD.Blu-ray.Remux.HEVC.HDR10.DTS-HD.MA.5.1-SPHD</title>
+            <guid isPermaLink="true">https://example.com/search?guid=609c77f099a94e11830e9f9b4725ee84</guid>
+            <link>https://api.example.com/api?t=get&amp;id=609c77f099a94e11830e9f9b4725ee84&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=609c77f099a94e11830e9f9b4725ee84</comments>
+            <pubDate>Sun, 08 Nov 2026 00:46:22 +0000</pubDate>
+            <category>Movies > UHD</category>
+            <description>The.Odyssey.2026.2160p.UHD.Blu-ray.Remux.HEVC.HDR10.DTS-HD.MA.5.1-SPHD</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=609c77f099a94e11830e9f9b4725ee84&amp;apikey=qwertyasdfgzxcvb" length="109267643000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2045"/>
+            <newznab:attr name="size" value="109267643000"/>
+            <newznab:attr name="guid" value="609c77f099a94e11830e9f9b4725ee84"/>
+        </item>
+        <item>
+            <title>the.odyssey.2026.1080p.blurayrip.opus.5.1.x265-lootera</title>
+            <guid isPermaLink="true">https://example.com/search?guid=8c3d5c5ac9344b70af19c79e7699b18d</guid>
+            <link>https://api.example.com/api?t=get&amp;id=8c3d5c5ac9344b70af19c79e7699b18d&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=8c3d5c5ac9344b70af19c79e7699b18d</comments>
+            <pubDate>Sun, 08 Nov 2026 00:10:35 +0000</pubDate>
+            <category>Movies > BluRay</category>
+            <description>the.odyssey.2026.1080p.blurayrip.opus.5.1.x265-lootera</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=8c3d5c5ac9344b70af19c79e7699b18d&amp;apikey=qwertyasdfgzxcvb" length="4728689000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2050"/>
+            <newznab:attr name="size" value="4728689000"/>
+            <newznab:attr name="guid" value="8c3d5c5ac9344b70af19c79e7699b18d"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.1080p.Blu-ray.Remux.AVC.DTS-HD.MA.5.1-SPHD</title>
+            <guid isPermaLink="true">https://example.com/search?guid=177cfcd0b02f492c96a35a2d91d3dbdb</guid>
+            <link>https://api.example.com/api?t=get&amp;id=177cfcd0b02f492c96a35a2d91d3dbdb&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=177cfcd0b02f492c96a35a2d91d3dbdb</comments>
+            <pubDate>Sat, 07 Nov 2026 22:56:39 +0000</pubDate>
+            <category>Movies > HD</category>
+            <description>The.Odyssey.2026.1080p.Blu-ray.Remux.AVC.DTS-HD.MA.5.1-SPHD</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=177cfcd0b02f492c96a35a2d91d3dbdb&amp;apikey=qwertyasdfgzxcvb" length="54244272000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2040"/>
+            <newznab:attr name="size" value="54244272000"/>
+            <newznab:attr name="guid" value="177cfcd0b02f492c96a35a2d91d3dbdb"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.2160p.UHD.br.remux.hdr.hevc-d3g</title>
+            <guid isPermaLink="true">https://example.com/search?guid=440acc1ef2974bce8bf4cc6e09bacc97</guid>
+            <link>https://api.example.com/api?t=get&amp;id=440acc1ef2974bce8bf4cc6e09bacc97&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=440acc1ef2974bce8bf4cc6e09bacc97</comments>
+            <pubDate>Sat, 07 Nov 2026 22:54:40 +0000</pubDate>
+            <category>Movies > UHD</category>
+            <description>The.Odyssey.2026.2160p.UHD.br.remux.hdr.hevc-d3g</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=440acc1ef2974bce8bf4cc6e09bacc97&amp;apikey=qwertyasdfgzxcvb" length="97038541000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2045"/>
+            <newznab:attr name="size" value="97038541000"/>
+            <newznab:attr name="guid" value="440acc1ef2974bce8bf4cc6e09bacc97"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.1080p.BluRay.LATINO-Ben.The.Men</title>
+            <guid isPermaLink="true">https://example.com/search?guid=beda09da3ced4229906c680f3fff2418</guid>
+            <link>https://api.example.com/api?t=get&amp;id=beda09da3ced4229906c680f3fff2418&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=beda09da3ced4229906c680f3fff2418</comments>
+            <pubDate>Sat, 07 Nov 2026 22:07:51 +0000</pubDate>
+            <category>Movies > BluRay</category>
+            <description>The.Odyssey.2026.1080p.BluRay.LATINO-Ben.The.Men</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=beda09da3ced4229906c680f3fff2418&amp;apikey=qwertyasdfgzxcvb" length="8646775000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2050"/>
+            <newznab:attr name="size" value="8646775000"/>
+            <newznab:attr name="guid" value="beda09da3ced4229906c680f3fff2418"/>
+        </item>
+        <item>
+            <title>The Odyssey 2026 2160p UHD BluRay REMUX HDR HEVC DTS-HD MA 5.1-d3g</title>
+            <guid isPermaLink="true">https://example.com/search?guid=8708909435bf41e58b56920aff207726</guid>
+            <link>https://api.example.com/api?t=get&amp;id=8708909435bf41e58b56920aff207726&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=8708909435bf41e58b56920aff207726</comments>
+            <pubDate>Sat, 07 Nov 2026 21:59:07 +0000</pubDate>
+            <category>Movies > UHD</category>
+            <description>The Odyssey 2026 2160p UHD BluRay REMUX HDR HEVC DTS-HD MA 5.1-d3g</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=8708909435bf41e58b56920aff207726&amp;apikey=qwertyasdfgzxcvb" length="114174540000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2045"/>
+            <newznab:attr name="size" value="114174540000"/>
+            <newznab:attr name="guid" value="8708909435bf41e58b56920aff207726"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.2160p.UHD.br.remux.hdr.hevc-d3g</title>
+            <guid isPermaLink="true">https://example.com/search?guid=72b771055f6f4841928bcfae2823381a</guid>
+            <link>https://api.example.com/api?t=get&amp;id=72b771055f6f4841928bcfae2823381a&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=72b771055f6f4841928bcfae2823381a</comments>
+            <pubDate>Sat, 07 Nov 2026 21:35:46 +0000</pubDate>
+            <category>Movies > UHD</category>
+            <description>The.Odyssey.2026.2160p.UHD.br.remux.hdr.hevc-d3g</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=72b771055f6f4841928bcfae2823381a&amp;apikey=qwertyasdfgzxcvb" length="97036203000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2045"/>
+            <newznab:attr name="size" value="97036203000"/>
+            <newznab:attr name="guid" value="72b771055f6f4841928bcfae2823381a"/>
+        </item>
+        <item>
+            <title>The Odyssey 2026 1080p BluRay REMUX AVC DTS-HD MA5.1-d3g</title>
+            <guid isPermaLink="true">https://example.com/search?guid=5e623595379b46c999762aff46930db7</guid>
+            <link>https://api.example.com/api?t=get&amp;id=5e623595379b46c999762aff46930db7&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=5e623595379b46c999762aff46930db7</comments>
+            <pubDate>Sat, 07 Nov 2026 21:17:53 +0000</pubDate>
+            <category>Movies > BluRay</category>
+            <description>The Odyssey 2026 1080p BluRay REMUX AVC DTS-HD MA5.1-d3g</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=5e623595379b46c999762aff46930db7&amp;apikey=qwertyasdfgzxcvb" length="59139742000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2050"/>
+            <newznab:attr name="size" value="59139742000"/>
+            <newznab:attr name="guid" value="5e623595379b46c999762aff46930db7"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.br.remux.avc-d3g</title>
+            <guid isPermaLink="true">https://example.com/search?guid=9f916ec1d5e145b8bc3c301146f71355</guid>
+            <link>https://api.example.com/api?t=get&amp;id=9f916ec1d5e145b8bc3c301146f71355&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=9f916ec1d5e145b8bc3c301146f71355</comments>
+            <pubDate>Sat, 07 Nov 2026 21:14:25 +0000</pubDate>
+            <category>Movies > BluRay</category>
+            <description>The.Odyssey.2026.br.remux.avc-d3g</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=9f916ec1d5e145b8bc3c301146f71355&amp;apikey=qwertyasdfgzxcvb" length="50270286000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2050"/>
+            <newznab:attr name="size" value="50270286000"/>
+            <newznab:attr name="guid" value="9f916ec1d5e145b8bc3c301146f71355"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.1080p.BluRay.DD+5.1.x264-playHD</title>
+            <guid isPermaLink="true">https://example.com/search?guid=9f05d70ee3a045ceb1894ebd0e4eb0e7</guid>
+            <link>https://api.example.com/api?t=get&amp;id=9f05d70ee3a045ceb1894ebd0e4eb0e7&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=9f05d70ee3a045ceb1894ebd0e4eb0e7</comments>
+            <pubDate>Sat, 07 Nov 2026 20:38:43 +0000</pubDate>
+            <category>Movies > BluRay</category>
+            <description>The.Odyssey.2026.1080p.BluRay.DD+5.1.x264-playHD</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=9f05d70ee3a045ceb1894ebd0e4eb0e7&amp;apikey=qwertyasdfgzxcvb" length="25689434000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2050"/>
+            <newznab:attr name="size" value="25689434000"/>
+            <newznab:attr name="guid" value="9f05d70ee3a045ceb1894ebd0e4eb0e7"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.720p.BluRay.DD+5.1.x264-playHD</title>
+            <guid isPermaLink="true">https://example.com/search?guid=056e7a5b55ea4f26bc32f9409ce0ba7f</guid>
+            <link>https://api.example.com/api?t=get&amp;id=056e7a5b55ea4f26bc32f9409ce0ba7f&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=056e7a5b55ea4f26bc32f9409ce0ba7f</comments>
+            <pubDate>Sat, 07 Nov 2026 20:37:50 +0000</pubDate>
+            <category>Movies > BluRay</category>
+            <description>The.Odyssey.2026.720p.BluRay.DD+5.1.x264-playHD</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=056e7a5b55ea4f26bc32f9409ce0ba7f&amp;apikey=qwertyasdfgzxcvb" length="12363862000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2050"/>
+            <newznab:attr name="size" value="12363862000"/>
+            <newznab:attr name="guid" value="056e7a5b55ea4f26bc32f9409ce0ba7f"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.1080p.Bluray.10Bit.DDP5.1.x265-NeoNoir</title>
+            <guid isPermaLink="true">https://example.com/search?guid=065661969ad64434becc73923849e477</guid>
+            <link>https://api.example.com/api?t=get&amp;id=065661969ad64434becc73923849e477&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=065661969ad64434becc73923849e477</comments>
+            <pubDate>Sat, 07 Nov 2026 20:12:36 +0000</pubDate>
+            <category>Movies > BluRay</category>
+            <description>The.Odyssey.2026.1080p.Bluray.10Bit.DDP5.1.x265-NeoNoir</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=065661969ad64434becc73923849e477&amp;apikey=qwertyasdfgzxcvb" length="3879718000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2050"/>
+            <newznab:attr name="size" value="3879718000"/>
+            <newznab:attr name="guid" value="065661969ad64434becc73923849e477"/>
+        </item>
+        <item>
+            <title>the.odyssey.2026.1080p.bluray.x264.dd.5.1-pahe.in</title>
+            <guid isPermaLink="true">https://example.com/search?guid=38e8c50bb7884618ae9c33ff3b408157</guid>
+            <link>https://api.example.com/api?t=get&amp;id=38e8c50bb7884618ae9c33ff3b408157&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=38e8c50bb7884618ae9c33ff3b408157</comments>
+            <pubDate>Sat, 07 Nov 2026 18:14:02 +0000</pubDate>
+            <category>Movies > BluRay</category>
+            <description>the.odyssey.2026.1080p.bluray.x264.dd.5.1-pahe.in</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=38e8c50bb7884618ae9c33ff3b408157&amp;apikey=qwertyasdfgzxcvb" length="5787385000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2050"/>
+            <newznab:attr name="size" value="5787385000"/>
+            <newznab:attr name="guid" value="38e8c50bb7884618ae9c33ff3b408157"/>
+        </item>
+        <item>
+            <title>the.odyssey.2026.720p.bluray.dd5.1.x264-zorosenpai</title>
+            <guid isPermaLink="true">https://example.com/search?guid=8b764ce3c31e4769a2dff921ea0bac2a</guid>
+            <link>https://api.example.com/api?t=get&amp;id=8b764ce3c31e4769a2dff921ea0bac2a&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=8b764ce3c31e4769a2dff921ea0bac2a</comments>
+            <pubDate>Sat, 07 Nov 2026 17:57:49 +0000</pubDate>
+            <category>Movies > BluRay</category>
+            <description>the.odyssey.2026.720p.bluray.dd5.1.x264-zorosenpai</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=8b764ce3c31e4769a2dff921ea0bac2a&amp;apikey=qwertyasdfgzxcvb" length="10997504000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2050"/>
+            <newznab:attr name="size" value="10997504000"/>
+            <newznab:attr name="guid" value="8b764ce3c31e4769a2dff921ea0bac2a"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.2160p.10bit.HDR.BluRay.6CH.x265.HEVC-PSA</title>
+            <guid isPermaLink="true">https://example.com/search?guid=9040552526484969814f8b44830846aa</guid>
+            <link>https://api.example.com/api?t=get&amp;id=9040552526484969814f8b44830846aa&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=9040552526484969814f8b44830846aa</comments>
+            <pubDate>Sat, 07 Nov 2026 16:51:08 +0000</pubDate>
+            <category>Movies > UHD</category>
+            <description>The.Odyssey.2026.2160p.10bit.HDR.BluRay.6CH.x265.HEVC-PSA</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=9040552526484969814f8b44830846aa&amp;apikey=qwertyasdfgzxcvb" length="5731288000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2045"/>
+            <newznab:attr name="size" value="5731288000"/>
+            <newznab:attr name="guid" value="9040552526484969814f8b44830846aa"/>
+        </item>
+        <item>
+            <title>The.Odyssey.2026.1080p.BluRay.HEVC.x265.5.1-BONE</title>
+            <guid isPermaLink="true">https://example.com/search?guid=e0e66b7fe54b479d9da905b0ad2c07b9</guid>
+            <link>https://api.example.com/api?t=get&amp;id=e0e66b7fe54b479d9da905b0ad2c07b9&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=e0e66b7fe54b479d9da905b0ad2c07b9</comments>
+            <pubDate>Sat, 07 Nov 2026 16:05:04 +0000</pubDate>
+            <category>Movies > BluRay</category>
+            <description>The.Odyssey.2026.1080p.BluRay.HEVC.x265.5.1-BONE</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=e0e66b7fe54b479d9da905b0ad2c07b9&amp;apikey=qwertyasdfgzxcvb" length="5542257000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2050"/>
+            <newznab:attr name="size" value="5542257000"/>
+            <newznab:attr name="guid" value="e0e66b7fe54b479d9da905b0ad2c07b9"/>
+        </item>
+        <item>
+            <title>the.odyssey.2026.10bit.1080p.bluray.h265.ac3.5.1.as76-ft</title>
+            <guid isPermaLink="true">https://example.com/search?guid=2768cabe88d042e8a6912631aaf4e320</guid>
+            <link>https://api.example.com/api?t=get&amp;id=2768cabe88d042e8a6912631aaf4e320&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=2768cabe88d042e8a6912631aaf4e320</comments>
+            <pubDate>Sat, 07 Nov 2026 15:51:10 +0000</pubDate>
+            <category>Movies > BluRay</category>
+            <description>the.odyssey.2026.10bit.1080p.bluray.h265.ac3.5.1.as76-ft</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=2768cabe88d042e8a6912631aaf4e320&amp;apikey=qwertyasdfgzxcvb" length="9671189000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2050"/>
+            <newznab:attr name="size" value="9671189000"/>
+            <newznab:attr name="guid" value="2768cabe88d042e8a6912631aaf4e320"/>
+        </item>
+        <item>
+            <title>the.odyssey.2026.imax.1080p.bluray.ddp5.1.x264-fas</title>
+            <guid isPermaLink="true">https://example.com/search?guid=f91fe6023e594b738019b15d042d1e16</guid>
+            <link>https://api.example.com/api?t=get&amp;id=f91fe6023e594b738019b15d042d1e16&amp;apikey=qwertyasdfgzxcvb</link>
+            <comments>https://example.com/search?guid=f91fe6023e594b738019b15d042d1e16</comments>
+            <pubDate>Sat, 07 Nov 2026 15:47:44 +0000</pubDate>
+            <category>Movies > BluRay</category>
+            <description>the.odyssey.2026.imax.1080p.bluray.ddp5.1.x264-fas</description>
+            <enclosure url="https://api.example.com/api?t=get&amp;id=f91fe6023e594b738019b15d042d1e16&amp;apikey=qwertyasdfgzxcvb" length="9832759000" type="application/x-nzb"/>
+            <newznab:attr name="category" value="2000"/>
+            <newznab:attr name="category" value="2050"/>
+            <newznab:attr name="size" value="9832759000"/>
+            <newznab:attr name="guid" value="f91fe6023e594b738019b15d042d1e16"/>
+        </item>
+    </channel>
+</rss>
