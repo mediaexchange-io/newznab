@@ -1,4 +1,7 @@
-// Package newznab decodes responses from Newznab-compatible Usenet indexers.
+// Package newznab is a client for Newznab-compatible Usenet indexers.
+//
+// Create a [Client] with [New], giving the indexer's full API endpoint URL
+// (such as https://indexer.example/api) and your API key.
 //
 // Every Newznab search function (search, tvsearch, movie, music, book,
 // details, ...) returns an RSS 2.0 feed extended with elements from the

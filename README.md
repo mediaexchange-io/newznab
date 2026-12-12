@@ -10,6 +10,16 @@ Client library for searching NZB indexers for content on Usenet.
 
 ## Usage
 
+```go
+import "github.com/mediaexchange-io/newznab"
+
+// Pass the full API endpoint URL, including its path, and your API key.
+client, err := newznab.New("https://indexer.example/api", "your-api-key")
+if err != nil {
+    // errors.Is(err, newznab.ErrInvalidEndpoint) or newznab.ErrMissingAPIKey
+}
+```
+
 ## Contributing
 
  1.  Fork it
@@ -24,7 +34,7 @@ Client library for searching NZB indexers for content on Usenet.
 
 ## License
 
-Copyright 2025 MediaExchange.io
+Copyright 2026 MediaExchange.io
 
 Licensed under the Apache License, Version 2.0 (the "License");
 you may not use this file except in compliance with the License.
@@ -37,4 +47,3 @@ distributed under the License is distributed on an "AS IS" BASIS,
 WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 See the License for the specific language governing permissions and
 limitations under the License.
-
