@@ -3,6 +3,7 @@ package newznab
 import (
 	"errors"
 	"fmt"
+	"net/http"
 	"net/url"
 	"strings"
 )
@@ -28,10 +29,27 @@ type Client struct {
 
 	// apiKey authenticates requests through the apikey query parameter.
 	apiKey string
+
+	// httpClient sends requests. It is never nil.
+	httpClient *http.Client
+}
+
+// Option configures a Client. Pass options to New.
+type Option func(*Client)
+
+// WithHTTPClient makes the Client send requests with hc instead of
+// http.DefaultClient, for example to set a timeout, a proxy or a custom
+// transport. A nil hc is ignored.
+func WithHTTPClient(hc *http.Client) Option {
+	return func(c *Client) {
+		if hc != nil {
+			c.httpClient = hc
+		}
+	}
 }
 
 // New returns a Client for the Newznab API at endpoint, authenticating with
-// apiKey.
+// apiKey and configured by opts, which are applied in order.
 //
 // endpoint is the full URL of the API, including its path, such as
 // https://indexer.example/api. It is used as given: New does not append
@@ -44,8 +62,10 @@ type Client struct {
 // apiKey must not be empty or blank. The API documentation lists CAPS and
 // REGISTER as needing no key, but every other function requires one.
 //
+// Requests are sent with http.DefaultClient unless WithHTTPClient is given.
+//
 // New does not contact the indexer.
-func New(endpoint, apiKey string) (*Client, error) {
+func New(endpoint, apiKey string, opts ...Option) (*Client, error) {
 	if strings.TrimSpace(apiKey) == "" {
 		return nil, ErrMissingAPIKey
 	}
@@ -81,7 +101,11 @@ func New(endpoint, apiKey string) (*Client, error) {
 		}
 	}
 
-	return &Client{endpoint: u, apiKey: apiKey}, nil
+	c := &Client{endpoint: u, apiKey: apiKey, httpClient: http.DefaultClient}
+	for _, opt := range opts {
+		opt(c)
+	}
+	return c, nil
 }
 
 // reservedParams are the query parameters every request sets, which an

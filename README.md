@@ -14,11 +14,36 @@ Client library for searching NZB indexers for content on Usenet.
 import "github.com/mediaexchange-io/newznab"
 
 // Pass the full API endpoint URL, including its path, and your API key.
-client, err := newznab.New("https://indexer.example/api", "your-api-key")
+client, err := newznab.New("https://indexer.example/api", "your-api-key",
+    newznab.WithHTTPClient(&http.Client{Timeout: 30 * time.Second}), // optional
+)
 if err != nil {
     // errors.Is(err, newznab.ErrInvalidEndpoint) or newznab.ErrMissingAPIKey
 }
+
+// Every search parameter is an option; leave out the ones you don't need.
+feed, err := client.Search(ctx,
+    newznab.WithQuery("linux iso"),
+    newznab.WithCategories(4000),
+    newznab.WithLimit(50),
+)
+var apiErr *newznab.Error
+switch {
+case errors.As(err, &apiErr):
+    // The indexer rejected the request, e.g. apiErr.Code == newznab.ErrCodeIncorrectCredentials,
+    // whatever the HTTP status it was sent with.
+case err != nil:
+    // errors.Is(err, newznab.ErrInvalidOption), newznab.ErrUnexpectedStatus,
+    // or a network error. Errors never contain the API key.
+}
+for _, item := range feed.Channel.Items {
+    fmt.Println(item.Title, item.Link)
+}
 ```
+
+Search options: `WithQuery`, `WithCategories`, `WithGroups`, `WithAttrs`,
+`WithExtended`, `WithLimit`, `WithOffset`, `WithMaxAge` and
+`WithDeleteFromCart`.
 
 ## Contributing
 

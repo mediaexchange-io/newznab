@@ -32,7 +32,9 @@ const (
 //	<error code="100" description="Incorrect user credentials"/>
 //
 // Newznab returns errors with an HTTP 200 status, so they are detected by
-// the document's root element. Decode returns them as *Error.
+// the document's root element. Decode returns them as *Error. Some indexers
+// and proxies send them with a 4xx or 5xx status instead; Client.Search
+// returns those as *Error too.
 type Error struct {
 	Code        int    `xml:"code,attr"`
 	Description string `xml:"description,attr"`
