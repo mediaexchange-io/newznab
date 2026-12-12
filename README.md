@@ -100,6 +100,30 @@ for _, item := range feed.Channel.Items {
 }
 ```
 
+To download the NZB of a search result, pass its ID to `Get`, which writes
+the NZB to any `io.Writer`:
+
+```go
+id, ok := feed.Channel.Items[0].ID()
+if !ok {
+    // The item carries no release ID.
+}
+f, err := os.Create("release.nzb")
+if err != nil {
+    // ...
+}
+defer f.Close()
+info, err := client.Get(ctx, id, f)
+// Errors are reported as for searches. An empty ID is newznab.ErrMissingID,
+// and a response that is neither an NZB nor a Newznab error, such as an HTML
+// page, is newznab.ErrUnexpectedResponse. Nothing is written to f in either case.
+fmt.Println(info.Filename, info.Size) // name suggested by the indexer, bytes written
+```
+
+`Get` always sends the request to the client's endpoint with the client's API
+key; it does not follow the item's `Link`. `info.Header` holds the response
+headers, including any `X-DNZB-*` headers the indexer sends.
+
 Options:
 
 | Function                     | Options                                                                                                                   |

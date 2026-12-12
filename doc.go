@@ -22,6 +22,12 @@
 // [WithTitle] and [WithAuthor] are [BookSearchOption] values for BookSearch
 // only.
 //
+// [Client.Get] runs the get function, which downloads the NZB of a release
+// and writes it to an [io.Writer]. It takes the release's ID (its GUID);
+// [Item.ID] returns the ID of a search result. Get reports an empty ID as
+// [ErrMissingID], and a response that is neither an NZB nor a Newznab error
+// as [ErrUnexpectedResponse].
+//
 // Every Newznab search function (search, tvsearch, movie, music, book,
 // details, ...) returns an RSS 2.0 feed extended with elements from the
 // Newznab namespace (see [NamespaceNewznab]). Use [Decode] to parse such a

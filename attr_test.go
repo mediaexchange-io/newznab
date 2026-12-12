@@ -131,3 +131,157 @@ func TestUsenetDate(t *testing.T) {
 	Assert.That(ok).IsFalse()
 	Assert.That(got).IsEqualTo(time.Time{})
 }
+
+func TestID(t *testing.T) {
+	const id = "6e26d2a6f7174dfe8e40d8726c161fec"
+	getLink := "https://api.example.com/api?t=get&id=" + id + "&apikey=key"
+	tests := map[string]struct {
+		item Item
+		want string
+	}{
+		"guid attr": {
+			item: item(AttrGUID, " "+id+" "),
+			want: id,
+		},
+		"guid attr first": {
+			item: Item{
+				Attrs:     []Attr{{Name: AttrGUID, Value: id}},
+				Link:      "https://api.example.com/api?t=get&id=other",
+				GUID:      GUID{Value: "another"},
+				Enclosure: Enclosure{URL: "https://api.example.com/api?t=get&id=other"},
+			},
+			want: id,
+		},
+		"blank guid attr": {
+			item: Item{Attrs: []Attr{{Name: AttrGUID, Value: " "}}, Link: getLink},
+			want: id,
+		},
+		"enclosure": {
+			item: Item{Enclosure: Enclosure{URL: getLink}},
+			want: id,
+		},
+		"enclosure before link": {
+			item: Item{
+				Enclosure: Enclosure{URL: getLink},
+				Link:      "https://api.example.com/api?t=get&id=other",
+			},
+			want: id,
+		},
+		"link": {
+			item: Item{Link: getLink},
+			want: id,
+		},
+		"link not get": {
+			item: Item{Link: "https://api.example.com/api?t=details&id=other", GUID: GUID{Value: id}},
+			want: id,
+		},
+		"bare guid": {
+			item: Item{GUID: GUID{Value: " " + id + " "}},
+			want: id,
+		},
+		"permalink guid query": {
+			item: Item{GUID: GUID{Value: "https://example.com/search?guid=" + id, IsPermaLink: true}},
+			want: id,
+		},
+		"permalink id query": {
+			item: Item{GUID: GUID{Value: "https://example.com/details?id=" + id, IsPermaLink: true}},
+			want: id,
+		},
+		"permalink path": {
+			item: Item{GUID: GUID{Value: "http://servername.com/rss/viewnzb/" + id, IsPermaLink: true}},
+			want: id,
+		},
+		"permalink path trailing slash": {
+			item: Item{GUID: GUID{Value: "https://indexer.example/details/" + id + "/", IsPermaLink: true}},
+			want: id,
+		},
+		"permalink escaped slash": {
+			item: Item{GUID: GUID{Value: "https://indexer.example/details/a%2Fb", IsPermaLink: true}},
+			want: "a/b",
+		},
+		"permalink escaped characters": {
+			item: Item{GUID: GUID{Value: "https://indexer.example/details/a%20b", IsPermaLink: true}},
+			want: "a b",
+		},
+		"permalink nzb file": {
+			item: Item{GUID: GUID{Value: "https://indexer.example/getnzb/" + id + ".nzb", IsPermaLink: true}},
+			want: id,
+		},
+		"permalink nzb file upper case": {
+			item: Item{GUID: GUID{Value: "https://indexer.example/getnzb/" + id + ".NZB"}},
+			want: id,
+		},
+		"relative permalink": {
+			item: Item{GUID: GUID{Value: "/details/" + id, IsPermaLink: true}},
+			want: id,
+		},
+		"relative permalink query": {
+			item: Item{GUID: GUID{Value: "/details?id=" + id, IsPermaLink: true}},
+			want: id,
+		},
+		"bare guid permalink": {
+			item: Item{GUID: GUID{Value: id, IsPermaLink: true}},
+			want: id,
+		},
+		"slash guid not permalink": {
+			item: Item{GUID: GUID{Value: "ab/cd"}},
+			want: "ab/cd",
+		},
+	}
+	for name, tc := range tests {
+		t.Run(name, func(t *testing.T) {
+			Assert := assert.With(t)
+
+			got, ok := tc.item.ID()
+			Assert.That(ok).IsTrue()
+			Assert.That(got).IsEqualTo(tc.want)
+		})
+	}
+}
+
+func TestIDNone(t *testing.T) {
+	tests := map[string]Item{
+		"empty":               {},
+		"blank":               {GUID: GUID{Value: " "}, Attrs: []Attr{{Name: AttrGUID, Value: ""}}},
+		"link not get":        {Link: "https://api.example.com/api?t=details&id=x"},
+		"get link without id": {Link: "https://api.example.com/api?t=get"},
+		"unparsable link":     {Link: "http://[::1/api?t=get&id=x"},
+		"permalink empty id":  {GUID: GUID{Value: "https://example.com/search?guid="}},
+		"permalink no path":   {GUID: GUID{Value: "https://example.com"}},
+		"permalink root":      {GUID: GUID{Value: "https://example.com/"}},
+		"permalink dot":       {GUID: GUID{Value: "https://example.com/."}},
+		"relative root":       {GUID: GUID{Value: "/", IsPermaLink: true}},
+	}
+	for name, it := range tests {
+		t.Run(name, func(t *testing.T) {
+			Assert := assert.With(t)
+
+			got, ok := it.ID()
+			Assert.That(ok).IsFalse()
+			Assert.That(got).IsEmpty()
+		})
+	}
+}
+
+// TestIDSearchFeed checks that every item of a real feed yields its guid
+// attribute, and that the link and the guid element agree with it.
+func TestIDSearchFeed(t *testing.T) {
+	Assert := assert.With(t)
+
+	feed, err := decodeFile(t, "search.xml")
+	Assert.That(err).IsOk()
+	stopOnFailure(t)
+	Assert.That(len(feed.Channel.Items) > 0).IsTrue()
+
+	for _, it := range feed.Channel.Items {
+		want, ok := it.Attr(AttrGUID)
+		Assert.That(ok).IsTrue()
+
+		got, ok := it.ID()
+		Assert.That(ok).IsTrue()
+		Assert.That(got).IsEqualTo(want)
+
+		Assert.That(getLinkID(it.Link)).IsEqualTo(want)
+		Assert.That(guidID(it.GUID)).IsEqualTo(want)
+	}
+}

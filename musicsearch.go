@@ -164,7 +164,7 @@ func (c *Client) MusicSearch(ctx context.Context, opts ...MusicSearchOption) (*R
 	if err := p.validate(); err != nil {
 		return nil, err
 	}
-	return c.get(ctx, c.musicSearchURL(&p))
+	return c.getFeed(ctx, c.musicSearchURL(&p))
 }
 
 // musicSearchURL returns the request URL for a music search with parameters

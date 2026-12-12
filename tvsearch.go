@@ -141,7 +141,7 @@ func (c *Client) TVSearch(ctx context.Context, opts ...TVSearchOption) (*RSS, er
 	if err := p.validate(); err != nil {
 		return nil, err
 	}
-	return c.get(ctx, c.tvSearchURL(&p))
+	return c.getFeed(ctx, c.tvSearchURL(&p))
 }
 
 // tvSearchURL returns the request URL for a TV search with parameters p.

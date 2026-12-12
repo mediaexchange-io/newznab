@@ -96,7 +96,7 @@ func (c *Client) MovieSearch(ctx context.Context, opts ...MovieSearchOption) (*R
 	if err := p.validate(); err != nil {
 		return nil, err
 	}
-	return c.get(ctx, c.movieSearchURL(&p))
+	return c.getFeed(ctx, c.movieSearchURL(&p))
 }
 
 // movieSearchURL returns the request URL for a movie search with parameters

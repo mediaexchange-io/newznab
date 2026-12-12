@@ -96,7 +96,7 @@ func (c *Client) BookSearch(ctx context.Context, opts ...BookSearchOption) (*RSS
 	if err := p.validate(); err != nil {
 		return nil, err
 	}
-	return c.get(ctx, c.bookSearchURL(&p))
+	return c.getFeed(ctx, c.bookSearchURL(&p))
 }
 
 // bookSearchURL returns the request URL for a book search with parameters p.

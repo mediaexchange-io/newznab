@@ -1,6 +1,7 @@
 package newznab
 
 import (
+	"net/url"
 	"strconv"
 	"strings"
 	"time"
@@ -122,6 +123,93 @@ func (it Item) attrInt(name string) (int64, bool) {
 		return 0, false
 	}
 	return n, true
+}
+
+// ID returns the release's ID: the GUID that Client.Get, and the API's
+// details and getnfo functions, take. ok is false if the item holds none.
+//
+// Indexers carry the ID in several places. ID returns the first non-blank
+// value of:
+//
+//  1. the guid attribute (see AttrGUID);
+//  2. the id query parameter of the Enclosure URL, then of the Link, when
+//     that URL calls the get function (t=get);
+//  3. the guid element (see Item.GUID). If it is an absolute URL, or a
+//     relative one such as /details/<id> marked isPermaLink="true", its guid
+//     or id query parameter if it has one, and otherwise the unescaped last
+//     segment of its path without any ".nzb" suffix, as in
+//     https://indexer.example/details/<id>.
+//
+// Leading and trailing white space is removed.
+func (it Item) ID() (id string, ok bool) {
+	if v, ok := it.Attr(AttrGUID); ok {
+		if v = strings.TrimSpace(v); v != "" {
+			return v, true
+		}
+	}
+	for _, link := range []string{it.Enclosure.URL, it.Link} {
+		if v := getLinkID(link); v != "" {
+			return v, true
+		}
+	}
+	if v := guidID(it.GUID); v != "" {
+		return v, true
+	}
+	return "", false
+}
+
+// getLinkID returns the id parameter of link if link calls the get
+// function, and "" otherwise.
+func getLinkID(link string) string {
+	u, err := url.Parse(strings.TrimSpace(link))
+	if err != nil {
+		return ""
+	}
+	query := u.Query()
+	if query.Get("t") != "get" {
+		return ""
+	}
+	return strings.TrimSpace(query.Get("id"))
+}
+
+// guidID returns the release ID held by a guid element: its value, or for a
+// URL its guid or id query parameter or the last segment of its path. The
+// value is read as a URL if it is absolute with a host, or if it is marked
+// as a permalink and its path holds a slash; a bare ID is returned as is.
+func guidID(guid GUID) string {
+	value := strings.TrimSpace(guid.Value)
+	u, err := url.Parse(value)
+	if err != nil {
+		return value
+	}
+	isURL := u.Host != "" || (guid.IsPermaLink && !u.IsAbs() && strings.Contains(u.Path, "/"))
+	if !isURL {
+		return value
+	}
+	query := u.Query()
+	for _, name := range []string{"guid", "id"} {
+		if query.Has(name) {
+			return strings.TrimSpace(query.Get(name))
+		}
+	}
+	// Split the escaped path, so that an escaped slash (%2F) stays part of
+	// the segment, then unescape the last non-empty segment.
+	segments := strings.Split(u.EscapedPath(), "/")
+	for i := len(segments) - 1; i >= 0; i-- {
+		if segments[i] == "" || segments[i] == "." {
+			continue
+		}
+		segment, err := url.PathUnescape(segments[i])
+		if err != nil {
+			segment = segments[i]
+		}
+		segment = strings.TrimSpace(segment)
+		if len(segment) > len(".nzb") && strings.EqualFold(segment[len(segment)-len(".nzb"):], ".nzb") {
+			segment = segment[:len(segment)-len(".nzb")]
+		}
+		return segment
+	}
+	return ""
 }
 
 // Size returns the release size in bytes from the size attribute. If the

@@ -7,7 +7,8 @@ import "fmt"
 // The API documentation's error table lists 300 for both "No such item" and
 // "Item already exists", but the function reference uses 310 for "Item
 // already exists" (cartadd); ErrCodeItemExists follows the function
-// reference.
+// reference. ErrCodeRequestLimit and ErrCodeDownloadLimit come from the nZEDb
+// API specification.
 const (
 	ErrCodeIncorrectCredentials   = 100 // Incorrect user credentials
 	ErrCodeAccountSuspended       = 101 // Account suspended
@@ -23,6 +24,8 @@ const (
 	ErrCodeFunctionNotAvailable   = 203 // Function not available
 	ErrCodeNoSuchItem             = 300 // No such item
 	ErrCodeItemExists             = 310 // Item already exists
+	ErrCodeRequestLimit           = 500 // Request limit reached
+	ErrCodeDownloadLimit          = 501 // Download limit reached
 	ErrCodeUnknown                = 900 // Unknown error
 	ErrCodeAPIDisabled            = 910 // API disabled
 )
@@ -33,8 +36,8 @@ const (
 //
 // Newznab returns errors with an HTTP 200 status, so they are detected by
 // the document's root element. Decode returns them as *Error. Some indexers
-// and proxies send them with a 4xx or 5xx status instead; Client.Search
-// returns those as *Error too.
+// and proxies send them with a 4xx or 5xx status instead; the Client's
+// search functions and Get return those as *Error too.
 type Error struct {
 	Code        int    `xml:"code,attr"`
 	Description string `xml:"description,attr"`

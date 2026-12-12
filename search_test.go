@@ -523,3 +523,24 @@ func ExampleClient_Search() {
 	// A.Public.Domain.Album.Name
 	// A.Public.Domain.Show.S01E01.XviD-TEAM
 }
+
+// TestSearchAPIErrorRedacted checks that an API key quoted in an indexer's
+// error description is removed, with a 2xx or a non-2xx status.
+func TestSearchAPIErrorRedacted(t *testing.T) {
+	body := []byte(`<error code="100" description="Incorrect user credentials (apikey=` + testAPIKey + `)"/>`)
+	for _, status := range []int{http.StatusOK, http.StatusUnauthorized} {
+		t.Run(strconv.Itoa(status), func(t *testing.T) {
+			Assert := assert.With(t)
+
+			srv := serveNZB(t, status, nil, body, nil, nil)
+			c := newTestClient(t, srv.URL+"/api")
+
+			_, err := c.Search(context.Background())
+			var apiErr *Error
+			Assert.That(err).IsErrorAs(&apiErr)
+			stopOnFailure(t)
+			Assert.That(apiErr.Code).IsEqualTo(ErrCodeIncorrectCredentials)
+			Assert.That(err.Error()).IsEqualTo("newznab: error 100: Incorrect user credentials (apikey=xxxxx)")
+		})
+	}
+}

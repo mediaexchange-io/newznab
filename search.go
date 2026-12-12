@@ -13,8 +13,8 @@ import (
 )
 
 // Errors returned by the search functions (Search, TVSearch, MovieSearch,
-// MusicSearch and BookSearch). They are wrapped with details, so test for
-// them with errors.Is.
+// MusicSearch and BookSearch) and, for ErrUnexpectedStatus, by Get. They are
+// wrapped with details, so test for them with errors.Is.
 var (
 	// ErrInvalidOption reports a search option with an invalid value, such
 	// as a negative limit. It is returned without contacting the indexer.
@@ -289,7 +289,7 @@ func (c *Client) Search(ctx context.Context, opts ...SearchOption) (*RSS, error)
 	if err := p.validate(); err != nil {
 		return nil, err
 	}
-	return c.get(ctx, c.searchURL(&p))
+	return c.getFeed(ctx, c.searchURL(&p))
 }
 
 // searchURL returns the request URL for a search with parameters p.
@@ -321,12 +321,26 @@ func (c *Client) requestURL(query url.Values) *url.URL {
 	return &u
 }
 
-// maxErrorBody is the most of a non-2xx response body that get reads,
+// maxErrorBody is the most of a non-2xx response body that send reads,
 // looking for a Newznab error. An <error> document is far smaller.
 const maxErrorBody = 64 << 10
 
-// get requests u and decodes the response as a Newznab feed.
-func (c *Client) get(ctx context.Context, u *url.URL) (*RSS, error) {
+// getFeed requests u and decodes the response as a Newznab feed.
+func (c *Client) getFeed(ctx context.Context, u *url.URL) (*RSS, error) {
+	resp, err := c.send(ctx, u)
+	if err != nil {
+		return nil, err
+	}
+	defer resp.Body.Close()
+	feed, err := Decode(resp.Body)
+	return feed, c.scrubAPIError(err)
+}
+
+// send requests u and returns the response if its status is 2xx; the caller
+// must close its body. A non-2xx response is read and closed, and returned
+// as an *Error if its body is a Newznab error, or as ErrUnexpectedStatus.
+// Errors are redacted.
+func (c *Client) send(ctx context.Context, u *url.URL) (*http.Response, error) {
 	req, err := http.NewRequestWithContext(ctx, http.MethodGet, u.String(), nil)
 	if err != nil {
 		return nil, fmt.Errorf("newznab: %w", c.redactError(err))
@@ -335,20 +349,20 @@ func (c *Client) get(ctx context.Context, u *url.URL) (*RSS, error) {
 	if err != nil {
 		return nil, fmt.Errorf("newznab: %w", c.redactError(err))
 	}
-	defer resp.Body.Close()
 
 	if resp.StatusCode < 200 || resp.StatusCode > 299 {
+		defer resp.Body.Close()
 		// Some indexers and proxies send a Newznab error with a 4xx or 5xx
 		// status: return it, so callers can test its code. Reading the body
 		// also lets the connection be reused.
 		body, _ := io.ReadAll(io.LimitReader(resp.Body, maxErrorBody))
 		var apiErr *Error
 		if _, err := Decode(bytes.NewReader(body)); errors.As(err, &apiErr) {
-			return nil, apiErr
+			return nil, c.scrubAPIError(apiErr)
 		}
 		return nil, fmt.Errorf("%w: %s", ErrUnexpectedStatus, resp.Status)
 	}
-	return Decode(resp.Body)
+	return resp, nil
 }
 
 // redactError returns err in a form safe to return to callers. The URL
@@ -375,16 +389,34 @@ func (c *Client) scrub(err error) error {
 		return nil
 	}
 	msg := err.Error()
-	scrubbed := msg
-	for _, secret := range c.secrets() {
-		for _, form := range []string{secret, url.QueryEscape(secret), url.PathEscape(secret)} {
-			scrubbed = strings.ReplaceAll(scrubbed, form, "xxxxx")
-		}
-	}
+	scrubbed := c.scrubText(msg)
 	if scrubbed == msg {
 		return err
 	}
 	return &redactedError{msg: scrubbed, err: err}
+}
+
+// scrubText returns s with each secret of c, as given or in its query- or
+// path-escaped form, replaced with "xxxxx".
+func (c *Client) scrubText(s string) string {
+	for _, secret := range c.secrets() {
+		for _, form := range []string{secret, url.QueryEscape(secret), url.PathEscape(secret)} {
+			s = strings.ReplaceAll(s, form, "xxxxx")
+		}
+	}
+	return s
+}
+
+// scrubAPIError removes c's secrets from the description of err if err is
+// an *Error, as an indexer may quote the API key it was sent, and returns
+// err. The *Error is changed in place, so it must be one just decoded from
+// a response; callers can still test it with errors.As.
+func (c *Client) scrubAPIError(err error) error {
+	var apiErr *Error
+	if errors.As(err, &apiErr) {
+		apiErr.Description = c.scrubText(apiErr.Description)
+	}
+	return err
 }
 
 // secrets returns the values that must not appear in an error message: the
