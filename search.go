@@ -12,9 +12,9 @@ import (
 	"strings"
 )
 
-// Errors returned by the search functions (Search, TVSearch, MovieSearch
-// and MusicSearch). They are wrapped with details, so test for them with
-// errors.Is.
+// Errors returned by the search functions (Search, TVSearch, MovieSearch,
+// MusicSearch and BookSearch). They are wrapped with details, so test for
+// them with errors.Is.
 var (
 	// ErrInvalidOption reports a search option with an invalid value, such
 	// as a negative limit. It is returned without contacting the indexer.
@@ -40,14 +40,15 @@ type SearchOption interface {
 // CommonOption sets a parameter shared by several search functions, such as
 // the query or the limit. It can be passed to Client.Search as a
 // SearchOption, to Client.TVSearch as a TVSearchOption, to
-// Client.MovieSearch as a MovieSearchOption and to Client.MusicSearch as a
-// MusicSearchOption.
+// Client.MovieSearch as a MovieSearchOption, to Client.MusicSearch as a
+// MusicSearchOption and to Client.BookSearch as a BookSearchOption.
 type CommonOption func(*commonParams)
 
 func (o CommonOption) applySearch(p *searchParams)           { o(&p.commonParams) }
 func (o CommonOption) applyTVSearch(p *tvSearchParams)       { o(&p.commonParams) }
 func (o CommonOption) applyMovieSearch(p *movieSearchParams) { o(&p.commonParams) }
 func (o CommonOption) applyMusicSearch(p *musicSearchParams) { o(&p.commonParams) }
+func (o CommonOption) applyBookSearch(p *bookSearchParams)   { o(&p.commonParams) }
 
 // searchOption sets a parameter that only Client.Search accepts.
 type searchOption func(*searchParams)
@@ -72,6 +73,29 @@ type commonParams struct {
 type searchParams struct {
 	commonParams
 	groups []string
+}
+
+// textParam is the value of a free-text search parameter. It is sent only
+// when set.
+type textParam struct {
+	value string
+	set   bool
+}
+
+// validate reports an empty or blank value, wrapped in ErrInvalidOption.
+// name names the parameter in the error message.
+func (t textParam) validate(name string) error {
+	if t.set && strings.TrimSpace(t.value) == "" {
+		return invalidOption("%s must not be empty or blank", name)
+	}
+	return nil
+}
+
+// encode sets the query parameter param to the value, if it is set.
+func (t textParam) encode(query url.Values, param string) {
+	if t.set {
+		query.Set(param, t.value)
+	}
 }
 
 // WithQuery sets the search terms (the q parameter). The indexer matches

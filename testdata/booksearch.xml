@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:newznab="http://www.newznab.com/DTD/2010/feeds/attributes/">
+<channel>
+<atom:link href="http://servername.com/api" rel="self" type="application/rss+xml" />
+<title>example.com</title>
+<description>example.com API results</description>
+<link>http://servername.com/</link>
+<language>en-gb</language>
+<webMaster>root@example.com (example.com)</webMaster>
+<category></category>
+<newznab:response offset="0" total="2"/>
+<item>
+	<title>A.Public.Domain.Book.Name</title>
+	<guid isPermaLink="true">http://servername.com/rss/viewnzb/e9c515e02346086e3a477a5436d7bc8c</guid>
+	<link>http://servername.com/rss/nzb/e9c515e02346086e3a477a5436d7bc8c&amp;i=1&amp;r=18cf9f0a736041465e3bd521d00a90b9</link>
+	<comments>http://servername.com/rss/viewnzb/e9c515e02346086e3a477a5436d7bc8c#comments</comments>
+	<pubDate>Sun, 06 Jun 2010 17:29:23 +0100</pubDate>
+	<category>Book &gt; Ebook</category>
+	<description>Some book</description>
+	<enclosure url="http://servername.com/rss/nzb/e9c515e02346086e3a477a5436d7bc8c&amp;i=1&amp;r=18cf9f0a736041465e3bd521d00a90b9" length="154653309" type="application/x-nzb" />
+	<newznab:attr name="category" value="7000" />
+	<newznab:attr name="category" value="7020" />
+	<newznab:attr name="size" value="144967295" />
+	<newznab:attr name="booktitle" value="Weather and Folk Lore of Peterborough and District" />
+	<newznab:attr name="author" value="Charles Dack" />
+	<newznab:attr name="publisher" value="Peterborough Natural History Society" />
+	<newznab:attr name="publishdate" value="Tue, 22 Jun 2010 06:54:22 +0100" />
+	<newznab:attr name="pages" value="123" />
+	<newznab:attr name="review" value="This book is a classic" />
+	<newznab:attr name="coverurl" value="http://servername.com/covers/book/12345.jpg" />
+</item>
+<item>
+	<title>Charles.Dack-Weather.and.Folk.Lore-Magazine-EPUB</title>
+	<guid isPermaLink="true">http://servername.com/rss/viewnzb/8c7bd63a5e4377a6e3802643e515c9e9</guid>
+	<link>http://servername.com/rss/nzb/8c7bd63a5e4377a6e3802643e515c9e9&amp;i=1&amp;r=18cf9f0a736041465e3bd521d00a90b9</link>
+	<comments>http://servername.com/rss/viewnzb/8c7bd63a5e4377a6e3802643e515c9e9#comments</comments>
+	<pubDate>Sun, 06 Jun 2010 16:12:05 +0100</pubDate>
+	<category>Book &gt; Mags</category>
+	<description>Some magazine</description>
+	<enclosure url="http://servername.com/rss/nzb/8c7bd63a5e4377a6e3802643e515c9e9&amp;i=1&amp;r=18cf9f0a736041465e3bd521d00a90b9" length="2097152" type="application/x-nzb" />
+	<newznab:attr name="category" value="7000" />
+	<newznab:attr name="category" value="7010" />
+	<newznab:attr name="size" value="2097152" />
+	<newznab:attr name="author" value="Charles Dack" />
+	<newznab:attr name="title" value="Weather and Folk Lore of Peterborough and District" />
+</item>
+</channel>
+</rss>

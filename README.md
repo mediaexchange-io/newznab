@@ -87,6 +87,19 @@ for _, item := range feed.Channel.Items {
 }
 ```
 
+Book searches take the title and author:
+
+```go
+feed, err := client.BookSearch(ctx,
+    newznab.WithAuthor("Charles Dack"),
+    newznab.WithCategories(7020),
+)
+for _, item := range feed.Channel.Items {
+    author, _ := item.Attr(newznab.AttrAuthor)
+    fmt.Println(author, item.Title)
+}
+```
+
 Options:
 
 | Function                     | Options                                                                                                                   |
@@ -97,12 +110,13 @@ Options:
 | `TVSearch` and `MovieSearch` | `WithIMDbID`, `WithTMDBID`, `WithTraktID`                                                                                 |
 | `MovieSearch`                | `WithGenre`                                                                                                               |
 | `MusicSearch`                | `WithArtist`, `WithAlbum`, `WithLabel`, `WithTrack`, `WithYear`, `WithGenreIDs`                                           |
+| `BookSearch`                 | `WithTitle`, `WithAuthor`                                                                                                 |
 
 Passing an option to a function that does not accept it is a compile error.
 Given several show or movie IDs, the indexer returns releases that match any
 of them. Indexers differ in which IDs they support; check the
-`supportedParams` of `tv-search`, `movie-search` and `music-search` (or
-`audio-search`) in their capabilities.
+`supportedParams` of `tv-search`, `movie-search`, `music-search` (or
+`audio-search`) and `book-search` in their capabilities.
 `WithIMDbID` takes the number without the `tt` prefix. TMDB and Trakt number
 shows and movies separately, so pass a show's ID to `TVSearch` and a movie's
 ID to `MovieSearch`. `WithRageID` is kept for indexers that still hold TVRage

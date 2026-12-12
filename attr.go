@@ -71,7 +71,7 @@ const (
 	AttrReview           = "review"
 
 	// Books.
-	AttrBookTitle   = "booktitle"
+	AttrBookTitle   = "booktitle"   // the spec's book-search example names it "title"
 	AttrPublishDate = "publishdate" // RFC 822
 	AttrAuthor      = "author"
 	AttrPages       = "pages"

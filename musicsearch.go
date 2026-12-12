@@ -22,29 +22,6 @@ type musicSearchOption func(*musicSearchParams)
 
 func (o musicSearchOption) applyMusicSearch(p *musicSearchParams) { o(p) }
 
-// textParam is the value of a free-text search parameter. It is sent only
-// when set.
-type textParam struct {
-	value string
-	set   bool
-}
-
-// validate reports an empty or blank value, wrapped in ErrInvalidOption.
-// name names the parameter in the error message.
-func (t textParam) validate(name string) error {
-	if t.set && strings.TrimSpace(t.value) == "" {
-		return invalidOption("%s must not be empty or blank", name)
-	}
-	return nil
-}
-
-// encode sets the query parameter param to the value, if it is set.
-func (t textParam) encode(query url.Values, param string) {
-	if t.set {
-		query.Set(param, t.value)
-	}
-}
-
 // musicSearchParams holds the parameters of a t=music request. The music
 // parameters are sent only when set.
 type musicSearchParams struct {
