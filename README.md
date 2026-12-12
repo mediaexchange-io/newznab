@@ -58,20 +58,38 @@ for _, item := range feed.Channel.Items {
 }
 ```
 
+Movie searches take a movie ID (from IMDb, TMDB or Trakt), and optionally a
+genre:
+
+```go
+feed, err := client.MovieSearch(ctx,
+    newznab.WithIMDbID(63350), // tt0063350
+    newznab.WithCategories(2040),
+)
+for _, item := range feed.Channel.Items {
+    imdb, _ := item.Attr(newznab.AttrIMDB)
+    fmt.Println(imdb, item.Title)
+}
+```
+
 Options:
 
-| Function   | Options                                                                                                                   |
-|------------|---------------------------------------------------------------------------------------------------------------------------|
-| Both       | `WithQuery`, `WithCategories`, `WithAttrs`, `WithExtended`, `WithLimit`, `WithOffset`, `WithMaxAge`, `WithDeleteFromCart` |
-| `Search`   | `WithGroups`                                                                                                              |
-| `TVSearch` | `WithTVDBID`, `WithTVMazeID`, `WithTMDBID`, `WithIMDbID`, `WithTraktID`, `WithRageID`, `WithSeason`, `WithEpisode`        |
+| Function                     | Options                                                                                                                   |
+|------------------------------|---------------------------------------------------------------------------------------------------------------------------|
+| All                          | `WithQuery`, `WithCategories`, `WithAttrs`, `WithExtended`, `WithLimit`, `WithOffset`, `WithMaxAge`, `WithDeleteFromCart` |
+| `Search`                     | `WithGroups`                                                                                                              |
+| `TVSearch`                   | `WithTVDBID`, `WithTVMazeID`, `WithRageID`, `WithSeason`, `WithEpisode`                                                   |
+| `TVSearch` and `MovieSearch` | `WithIMDbID`, `WithTMDBID`, `WithTraktID`                                                                                 |
+| `MovieSearch`                | `WithGenre`                                                                                                               |
 
 Passing an option to a function that does not accept it is a compile error.
-Given several show IDs, the indexer returns releases that match any of them.
-Indexers differ in which show IDs they support; check the `supportedParams` of
-`tv-search` in their capabilities. `WithIMDbID` takes the number without the
-`tt` prefix. `WithRageID` is kept for indexers that still hold TVRage IDs, but
-TVRage closed in 2015; prefer another show ID.
+Given several show or movie IDs, the indexer returns releases that match any
+of them. Indexers differ in which IDs they support; check the
+`supportedParams` of `tv-search` and `movie-search` in their capabilities.
+`WithIMDbID` takes the number without the `tt` prefix. TMDB and Trakt number
+shows and movies separately, so pass a show's ID to `TVSearch` and a movie's
+ID to `MovieSearch`. `WithRageID` is kept for indexers that still hold TVRage
+IDs, but TVRage closed in 2015; prefer another show ID.
 
 ## Contributing
 

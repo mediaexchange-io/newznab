@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:newznab="http://www.newznab.com/DTD/2010/feeds/attributes/">
+<channel>
+<atom:link href="http://servername.com/api" rel="self" type="application/rss+xml" />
+<title>example.com</title>
+<description>example.com API results</description>
+<link>http://servername.com/</link>
+<language>en-gb</language>
+<webMaster>root@example.com (example.com)</webMaster>
+<category></category>
+<newznab:response offset="0" total="2"/>
+<item>
+	<title>Night.of.the.Living.Dead.1968.720p.BluRay.DTS.x264-TEAM</title>
+	<guid isPermaLink="true">http://servername.com/rss/viewnzb/0a1b2c3d4e5f60718293a4b5c6d7e8f9</guid>
+	<link>http://servername.com/rss/nzb/0a1b2c3d4e5f60718293a4b5c6d7e8f9&amp;i=1&amp;r=18cf9f0a736041465e3bd521d00a90b9</link>
+	<comments>http://servername.com/rss/viewnzb/0a1b2c3d4e5f60718293a4b5c6d7e8f9#comments</comments>
+	<pubDate>Tue, 08 Jun 2010 21:15:00 +0000</pubDate>
+	<category>Movies &gt; HD</category>
+	<description>A public domain movie</description>
+	<enclosure url="http://servername.com/rss/nzb/0a1b2c3d4e5f60718293a4b5c6d7e8f9&amp;i=1&amp;r=18cf9f0a736041465e3bd521d00a90b9" length="4294967295" type="application/x-nzb" />
+	<newznab:attr name="category" value="2000" />
+	<newznab:attr name="category" value="2040" />
+	<newznab:attr name="size" value="4294967295" />
+	<newznab:attr name="imdb" value="0063350" />
+	<newznab:attr name="imdbtitle" value="Night of the Living Dead" />
+	<newznab:attr name="imdbyear" value="1968" />
+	<newznab:attr name="imdbscore" value="7.8" />
+	<newznab:attr name="genre" value="Horror, Thriller" />
+	<newznab:attr name="tmdbid" value="10331" />
+	<newznab:attr name="coverurl" value="http://servername.com/covers/movies/0063350-cover.jpg" />
+</item>
+<item>
+	<title>Night.of.the.Living.Dead.1968.DVDRip.XviD-TEAM</title>
+	<guid isPermaLink="true">http://servername.com/rss/viewnzb/f9e8d7c6b5a4938271605f4e3d2c1b0a</guid>
+	<link>http://servername.com/rss/nzb/f9e8d7c6b5a4938271605f4e3d2c1b0a&amp;i=1&amp;r=18cf9f0a736041465e3bd521d00a90b9</link>
+	<comments>http://servername.com/rss/viewnzb/f9e8d7c6b5a4938271605f4e3d2c1b0a#comments</comments>
+	<pubDate>Tue, 08 Jun 2010 20:45:00 +0000</pubDate>
+	<category>Movies &gt; SD</category>
+	<description>A public domain movie</description>
+	<enclosure url="http://servername.com/rss/nzb/f9e8d7c6b5a4938271605f4e3d2c1b0a&amp;i=1&amp;r=18cf9f0a736041465e3bd521d00a90b9" length="734003200" type="application/x-nzb" />
+	<newznab:attr name="category" value="2000" />
+	<newznab:attr name="category" value="2030" />
+	<newznab:attr name="size" value="734003200" />
+	<newznab:attr name="imdb" value="0063350" />
+</item>
+</channel>
+</rss>

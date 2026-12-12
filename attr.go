@@ -30,9 +30,9 @@ const (
 	AttrEpisode   = "episode"
 	AttrTVDBID    = "tvdbid"    // TheTVDB show ID
 	AttrTVMazeID  = "tvmazeid"  // TVMaze show ID
-	AttrTMDBID    = "tmdbid"    // TMDB show (TV) ID
+	AttrTMDBID    = "tmdbid"    // TMDB show (TV) ID; some indexers send it for movies too
 	AttrIMDBID    = "imdbid"    // IMDb show ID, which may carry the "tt" prefix
-	AttrTraktID   = "traktid"   // Trakt show ID
+	AttrTraktID   = "traktid"   // Trakt show ID; some indexers send it for movies too
 	AttrRageID    = "rageid"    // TVRage show ID (TVRage closed in 2015)
 	AttrTVRageID  = "tvrageid"  // TVRage show ID, as some indexers name it
 	AttrTVTitle   = "tvtitle"   // show title
@@ -48,7 +48,7 @@ const (
 	AttrGenre      = "genre"
 
 	// Movies.
-	AttrIMDB         = "imdb" // IMDb ID without the "tt" prefix
+	AttrIMDB         = "imdb" // IMDb movie ID without the "tt" prefix, such as 0063350
 	AttrIMDBScore    = "imdbscore"
 	AttrIMDBTitle    = "imdbtitle"
 	AttrIMDBTagline  = "imdbtagline"

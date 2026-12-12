@@ -2,16 +2,16 @@ package newznab
 
 import (
 	"context"
-	"fmt"
 	"net/url"
 	"strings"
 )
 
 // TVSearchOption sets a parameter of Client.TVSearch. The options that
-// TVSearch shares with other search functions are CommonOption values; the
-// show ID options (WithTVDBID, WithTVMazeID, WithTMDBID, WithIMDbID,
-// WithTraktID and WithRageID), WithSeason and WithEpisode are specific to
-// TVSearch. Options are applied in order. Options that take a single value
+// TVSearch shares with other search functions are CommonOption values and,
+// for the show IDs WithIMDbID, WithTMDBID and WithTraktID, IDOption values;
+// the other show ID options (WithTVDBID, WithTVMazeID and WithRageID),
+// WithSeason and WithEpisode are specific to TVSearch. Options are applied
+// in order. Options that take a single value
 // replace the value of an earlier option of the same kind; options that take
 // a list add to it.
 type TVSearchOption interface {
@@ -23,89 +23,33 @@ type tvSearchOption func(*tvSearchParams)
 
 func (o tvSearchOption) applyTVSearch(p *tvSearchParams) { o(p) }
 
-// showIDKind identifies a show ID parameter of a TV search.
-type showIDKind int
-
-const (
-	showTVDB showIDKind = iota
-	showTVMaze
-	showTMDB
-	showIMDb
-	showTrakt
-	showRage
-	numShowIDKinds
-)
-
-// showIDParams describes each show ID parameter: its name in the query, the
-// database it comes from (for error messages), and the minimum number of
-// digits it is sent with, padded with leading zeros.
-var showIDParams = [numShowIDKinds]struct {
-	param  string
-	source string
-	digits int
-}{
-	showTVDB:   {"tvdbid", "TVDB", 0},
-	showTVMaze: {"tvmazeid", "TVMaze", 0},
-	showTMDB:   {"tmdbid", "TMDB", 0},
-	showIMDb:   {"imdbid", "IMDb", 7},
-	showTrakt:  {"traktid", "Trakt", 0},
-	showRage:   {"rid", "TVRage", 0},
-}
-
-// showID is the value of a show ID parameter. It is sent only when set.
-type showID struct {
-	id  int
-	set bool
-}
-
 // tvSearchParams holds the parameters of a t=tvsearch request. The TV
 // parameters are sent only when set.
 type tvSearchParams struct {
 	commonParams
-	showIDs    [numShowIDKinds]showID
+	ids        mediaIDs
 	season     string
 	seasonSet  bool
 	episode    string
 	episodeSet bool
 }
 
-// withShowID returns an option that sets the show ID of the given kind.
-func withShowID(kind showIDKind, id int) TVSearchOption {
-	return tvSearchOption(func(p *tvSearchParams) {
-		p.showIDs[kind] = showID{id: id, set: true}
-	})
+// withShowID returns an option that sets a show ID that only TVSearch
+// accepts.
+func withShowID(kind idKind, id int) TVSearchOption {
+	return tvSearchOption(func(p *tvSearchParams) { p.ids.set(kind, id) })
 }
 
 // WithTVDBID restricts the search to the show with the given TheTVDB ID (the
 // tvdbid parameter), such as 73739. id must be positive. It is the show ID
 // most indexers support; see Client.TVSearch for how show IDs combine. Only
 // Client.TVSearch accepts it.
-func WithTVDBID(id int) TVSearchOption { return withShowID(showTVDB, id) }
+func WithTVDBID(id int) TVSearchOption { return withShowID(idTVDB, id) }
 
 // WithTVMazeID restricts the search to the show with the given TVMaze ID (the
 // tvmazeid parameter), such as 73. id must be positive. See Client.TVSearch
 // for how show IDs combine. Only Client.TVSearch accepts it.
-func WithTVMazeID(id int) TVSearchOption { return withShowID(showTVMaze, id) }
-
-// WithTMDBID restricts the search to the show with the given TMDB (The Movie
-// Database) TV ID (the tmdbid parameter), such as 1399. TMDB numbers TV shows
-// and movies separately, so this must be the show's TV ID. id must be
-// positive. See Client.TVSearch for how show IDs combine. Only
-// Client.TVSearch accepts it.
-func WithTMDBID(id int) TVSearchOption { return withShowID(showTMDB, id) }
-
-// WithIMDbID restricts the search to the show with the given IMDb ID (the
-// imdbid parameter). id is the number of the show's IMDb title ID, without
-// the "tt" prefix: 944947 for tt0944947. It must be positive. It is sent as
-// in the Newznab specification, as digits without the prefix, padded with
-// leading zeros to at least seven digits, such as 0944947. See
-// Client.TVSearch for how show IDs combine. Only Client.TVSearch accepts it.
-func WithIMDbID(id int) TVSearchOption { return withShowID(showIMDb, id) }
-
-// WithTraktID restricts the search to the show with the given Trakt ID (the
-// traktid parameter), such as 1390. id must be positive. See Client.TVSearch
-// for how show IDs combine. Only Client.TVSearch accepts it.
-func WithTraktID(id int) TVSearchOption { return withShowID(showTrakt, id) }
+func WithTVMazeID(id int) TVSearchOption { return withShowID(idTVMaze, id) }
 
 // WithRageID restricts the search to the show with the given TVRage ID (the
 // rid parameter). id must be positive. TVRage closed in 2015, so its IDs
@@ -113,7 +57,7 @@ func WithTraktID(id int) TVSearchOption { return withShowID(showTrakt, id) }
 // WithTVDBID. The rid parameter remains part of the API, and indexers that
 // keep TVRage IDs still accept it. See Client.TVSearch for how show IDs
 // combine. Only Client.TVSearch accepts it.
-func WithRageID(id int) TVSearchOption { return withShowID(showRage, id) }
+func WithRageID(id int) TVSearchOption { return withShowID(idRage, id) }
 
 // WithSeason restricts the search to the given season of a show (the season
 // parameter). The API takes the season as a string, such as "13" or "S13";
@@ -146,10 +90,8 @@ func (p *tvSearchParams) validate() error {
 	if err := p.commonParams.validate(); err != nil {
 		return err
 	}
-	for kind, v := range p.showIDs {
-		if v.set && v.id <= 0 {
-			return invalidOption("%s ID %d is not positive", showIDParams[kind].source, v.id)
-		}
+	if err := p.ids.validate(); err != nil {
+		return err
 	}
 	switch {
 	case p.seasonSet && strings.TrimSpace(p.season) == "":
@@ -169,8 +111,8 @@ func (p *tvSearchParams) validate() error {
 //
 // Every parameter is given as an option. Besides the CommonOption values
 // such as WithQuery and WithLimit, TVSearch accepts the show ID options
-// (WithTVDBID, WithTVMazeID, WithTMDBID, WithIMDbID, WithTraktID and
-// WithRageID), WithSeason and WithEpisode:
+// (WithTVDBID, WithTVMazeID, WithRageID, and the IDOption values WithTMDBID,
+// WithIMDbID and WithTraktID), WithSeason and WithEpisode:
 //
 //	feed, err := client.TVSearch(ctx,
 //		newznab.WithTVDBID(73739),
@@ -206,12 +148,7 @@ func (c *Client) TVSearch(ctx context.Context, opts ...TVSearchOption) (*RSS, er
 func (c *Client) tvSearchURL(p *tvSearchParams) *url.URL {
 	query := c.newQuery("tvsearch")
 	p.commonParams.encode(query)
-	for kind, v := range p.showIDs {
-		if v.set {
-			param := showIDParams[kind]
-			query.Set(param.param, fmt.Sprintf("%0*d", param.digits, v.id))
-		}
-	}
+	p.ids.encode(query)
 	if p.seasonSet {
 		query.Set("season", p.season)
 	}

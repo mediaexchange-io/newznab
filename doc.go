@@ -4,15 +4,18 @@
 // (such as https://indexer.example/api) and your API key. Options such as
 // [WithHTTPClient] configure the client.
 //
-// [Client.Search] runs the search function and [Client.TVSearch] the TV
-// search function. Their parameters are given as options; leave out the ones
-// you do not need. Options both functions accept, such as [WithQuery],
-// [WithCategories] and [WithLimit], are [CommonOption] values. Options
-// specific to one function are typed so the compiler rejects them elsewhere:
-// [WithGroups] is a [SearchOption] for Search only, and the show ID options
-// ([WithTVDBID], [WithTVMazeID], [WithTMDBID], [WithIMDbID], [WithTraktID] and
+// [Client.Search] runs the search function, [Client.TVSearch] the TV search
+// function and [Client.MovieSearch] the movie search function. Their
+// parameters are given as options; leave out the ones you do not need.
+// Options every function accepts, such as [WithQuery], [WithCategories] and
+// [WithLimit], are [CommonOption] values. The ID options TVSearch and
+// MovieSearch share ([WithIMDbID], [WithTMDBID] and [WithTraktID]) are
+// [IDOption] values. Options specific to one function are typed so the
+// compiler rejects them elsewhere: [WithGroups] is a [SearchOption] for Search
+// only; the other show ID options ([WithTVDBID], [WithTVMazeID] and
 // [WithRageID]), [WithSeason] and [WithEpisode] are [TVSearchOption] values for
-// TVSearch only.
+// TVSearch only; and [WithGenre] is a [MovieSearchOption] for MovieSearch
+// only.
 //
 // Every Newznab search function (search, tvsearch, movie, music, book,
 // details, ...) returns an RSS 2.0 feed extended with elements from the
