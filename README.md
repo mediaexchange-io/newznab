@@ -148,6 +148,26 @@ IDs, but TVRage closed in 2015; prefer another show ID. `WithGenre` takes a
 movie genre's name, while `WithGenreIDs` takes the numeric IDs of the
 indexer's music genres.
 
+## Command-line demo
+
+`cmd/newznab` is a small command that demonstrates the library, with one
+subcommand per function: `search`, `tvsearch`, `moviesearch`, `musicsearch`,
+`booksearch` and `get`. Each flag maps to one option; flags left out are not
+sent.
+
+```sh
+go install github.com/mediaexchange-io/newznab/cmd/newznab@latest
+
+export NEWZNAB_URL=https://indexer.example/api NEWZNAB_APIKEY=your-api-key
+newznab tvsearch -tvdbid 73739 -season 1 -ep 2
+newznab moviesearch -imdbid tt0133093 -cat 2040
+newznab get 1a2b3c4d5e6f708192a3b4c5d6e7f809
+```
+
+`get` saves the NZB in the current directory as `<title>.nzb`, using the title
+recorded in the NZB (or `-title` if given), and never overwrites an existing
+file. Run `newznab <command> -h` to list a command's flags.
+
 ## Contributing
 
  1.  Fork it

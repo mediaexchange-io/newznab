@@ -4,9 +4,13 @@ help: ## Display valid Makefile targets.
 	@echo
 	@grep -E '^[a-zA-Z_-]+:\s*##\s*.*$$' $(MAKEFILE_LIST) | sed -H 's/:\s*##\s*/#/' | column -s '#' -t
 
+.PHONY: build
+build: ## Build the newznab demo command line app
+	@go build -o newznab ./cmd/newznab
+
 .PHONY: clean
 clean: ## Clean up build artifacts
-	@rm -f coverage.out coverage.html
+	@rm -f coverage.out coverage.html newznab
 
 .PHONY: update
 update: ## Updates go module dependencies

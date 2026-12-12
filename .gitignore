@@ -1,3 +1,6 @@
+# Build artifacts
+/newznab
+
 # Coverage artifacts
 coverage.html
 coverage.out
