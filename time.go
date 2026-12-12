@@ -53,9 +53,10 @@ func parseDate(s string) (time.Time, error) {
 	return time.Time{}, fmt.Errorf("newznab: unrecognized date %q", s)
 }
 
-// Time is a time.Time that decodes from the RFC 822 date formats used in RSS.
-// An empty element, or one that cannot be parsed, decodes to the zero time so
-// that one malformed date does not cause the whole feed to be rejected.
+// Time is a time.Time that decodes from the RFC 822 date formats used in RSS,
+// in an element or an attribute. An empty value, or one that cannot be
+// parsed, decodes to the zero time so that one malformed date does not cause
+// the whole document to be rejected.
 type Time struct {
 	time.Time
 }
@@ -67,5 +68,13 @@ func (t *Time) UnmarshalXML(d *xml.Decoder, start xml.StartElement) error {
 		return err
 	}
 	t.Time, _ = parseDate(s) // zero time on error
+	return nil
+}
+
+// UnmarshalXMLAttr implements xml.UnmarshalerAttr, for dates carried in
+// attributes, such as a group's lastupdate in the capabilities. As with
+// elements, an empty value or one that cannot be parsed gives the zero time.
+func (t *Time) UnmarshalXMLAttr(attr xml.Attr) error {
+	t.Time, _ = parseDate(attr.Value) // zero time on error
 	return nil
 }

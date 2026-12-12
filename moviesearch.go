@@ -36,8 +36,8 @@ type movieSearchParams struct {
 // Drama, Romance". g is sent as given and must not be empty or blank. Not
 // every indexer supports it: it appears in the Newznab specification but not
 // in nZEDb's, and an indexer that supports it lists genre in the
-// supportedParams of movie-search in its capabilities. Only
-// Client.MovieSearch accepts it.
+// supportedParams of movie-search in its capabilities (see Client.Caps and
+// SearchCapability.Supports). Only Client.MovieSearch accepts it.
 func WithGenre(g string) MovieSearchOption {
 	return movieSearchOption(func(p *movieSearchParams) {
 		p.genre = g
@@ -80,8 +80,8 @@ func (p *movieSearchParams) validate() error {
 // query. The IMDb ID is the only movie ID in the Newznab specification, so
 // it is the one most indexers support; TMDB and Trakt IDs are common
 // extensions. An indexer may answer a parameter it does not support with an
-// empty feed rather than an error; its capabilities (the supportedParams of
-// movie-search) list the ones it supports.
+// empty feed rather than an error; Client.Caps lists the ones it supports
+// (caps.Searching.MovieSearch.Supports("imdbid"), for example).
 //
 // Errors are reported as by Search: an invalid option is ErrInvalidOption,
 // returned before any request is made; a Newznab error from the indexer is

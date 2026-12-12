@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  The CAPS example from the Newznab API documentation
+  (https://newznab.readthedocs.io/en/latest/misc/api.html), with its
+  invalid closing </xml> removed, extended with the music-search and
+  book-search functions, and with groups, genres and tags as described in
+  the documentation's field table and sent by real indexers.
+-->
+<caps>
+  <!-- server information -->
+  <server version="1.0" title="Newznab" strapline="A great usenet indexer"
+          email="info@newznab.com" url="http://servername.com/"
+          image="http://servername.com/theme/black/images/banner.jpg"/>
+
+  <limits max="100" default="50"/>
+
+  <retention days="400"/>
+
+  <registration available="yes" open="yes" />
+
+  <searching>
+    <search available="yes" supportedParams="q"/>
+    <tv-search available="yes" supportedParams="q,rid,tvdbid,imdbid,tvmazeid,season,ep"/>
+    <movie-search available="yes" supportedParams="q,imdbid,genre"/>
+    <music-search available="yes" supportedParams="q,artist,album,label,track,year,genre"/>
+    <book-search available="no" supportedParams="title, author"/>
+  </searching>
+
+  <categories>
+    <category id="1000" name="Console">
+      <subcat id="1010" name="NDS"/>
+      <subcat id="1020" name="PSP"/>
+    </category>
+    <category id="2000" name="Movies">
+      <subcat id="2010" name="Foreign"/>
+    </category>
+    <!-- site specific categories -->
+    <category id="1000001" name="Debian" description="Latest Debian stuff"/>
+    <category id="1000002" name="Mandrake 2010">
+      <subcat id="1000003" name="Mandrake 2010 HD"/>
+      <subcat id="1000004" name="Mandrake 2010 SD"/>
+    </category>
+  </categories>
+
+  <groups>
+    <group name="alt.binaries.teevee" description="TV &amp; more" lastupdate="Tue, 22 Jun 2010 08:23:38 +0000"/>
+    <group name="alt.binaries.cd.image" description="" lastupdate=""/>
+  </groups>
+
+  <genres>
+    <genre id="1" categoryid="3000" name="Blues"/>
+    <genre id="2" categoryid="3000" name="Jazz"/>
+  </genres>
+
+  <tags>
+    <tag name="anime" description="Anime"/>
+  </tags>
+</caps>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  The CAPS example from the nZEDb Newznab API specification
+  (https://github.com/nZEDb/nZEDb/blob/0.x/docs/newznab_api_specification.txt),
+  with its invalid closing </xml> removed.
+-->
+<caps>
+  <!-- server information -->
+  <server version="1.0" title="nZEDb" strapline="A great usenet indexer"
+          email="info@nZEDb.com" url="http://servername.com/"
+          image="http://servername.com/theme/black/images/banner.jpg"/>
+
+  <limits max="100" default="50"/>
+
+  <retention days="400"/>
+
+  <registration available="yes" open="yes" />
+
+  <searching>
+    <search available="yes" supportedParams="q,group"/>
+    <tv-search available="yes" supportedParams="q,rid,tvdbid,vid,traktid,tvmazeid,imdbid,tmdbid,season,ep"/>
+    <movie-search available="yes" supportedParams="q,imdbid"/>
+    <audio-search available="no" supportedParams=""/>
+  </searching>
+
+  <categories>
+    <category id="1000" name="Console">
+      <subcat id="1010" name="NDS"/>
+      <subcat id="1020" name="PSP"/>
+    </category>
+    <category id="2000" name="Movies">
+      <subcat id="2010" name="Foreign"/>
+    </category>
+    <!-- site specific categories -->
+    <category id="1000001" name="MotoGP" description="Latest MotoGP stuff"/>
+    <category id="1000002" name="Fifa 2010">
+      <subcat id="1000003" name="Fifa 2010 HD"/>
+      <subcat id="1000004" name="Fifa 2010 SD"/>
+    </category>
+  </categories>
+</caps>

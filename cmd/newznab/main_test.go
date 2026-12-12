@@ -9,12 +9,14 @@ import (
 	"net/url"
 	"os"
 	"path/filepath"
+	"reflect"
 	"strings"
 	"testing"
 )
 
 // fixtures maps each API function to the test data file served for it.
 var fixtures = map[string]string{
+	"caps":     "caps.xml",
 	"search":   "search.xml",
 	"tvsearch": "tvsearch.xml",
 	"movie":    "moviesearch.xml",
@@ -90,6 +92,40 @@ func TestSearchCommands(t *testing.T) {
 				t.Errorf("output has no result table:\n%s", out)
 			}
 		})
+	}
+}
+
+func TestCaps(t *testing.T) {
+	srv, last := newServer(t)
+	out, err := runCLI(t, srv, "caps")
+	if err != nil {
+		t.Fatalf("run: %v", err)
+	}
+	want := url.Values{"t": {"caps"}, "apikey": {"secret"}, "o": {"xml"}}
+	if got := *last; !reflect.DeepEqual(got, want) {
+		t.Errorf("query = %v, want %v", got, want)
+	}
+	for _, want := range []string{
+		"Newznab 1.0",
+		"default 50, max 100",
+		"400 days",
+		"available, open",
+		"tv-search     yes        q,rid,tvdbid,imdbid,tvmazeid,season,ep",
+		"book-search   no         title,author",
+		"1000     Console",
+		"1010       NDS",
+		"1000001  Debian",
+		"Genres:",
+		"alt.binaries.teevee",
+		"Tags:",
+	} {
+		if !strings.Contains(out, want) {
+			t.Errorf("output does not contain %q:\n%s", want, out)
+		}
+	}
+
+	if _, err := runCLI(t, srv, "caps", "extra"); err == nil || !strings.Contains(err.Error(), `unexpected argument "extra"`) {
+		t.Errorf("err = %v, want unexpected argument", err)
 	}
 }
 

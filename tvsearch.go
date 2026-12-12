@@ -125,8 +125,8 @@ func (p *tvSearchParams) validate() error {
 // match any of them. A show ID identifies the show more reliably than a
 // query. Not every indexer supports every show ID, and an indexer may
 // answer a parameter it does not support with an empty feed rather than an
-// error; its capabilities (the supportedParams of tv-search) list the ones
-// it supports.
+// error; Client.Caps lists the ones it supports
+// (caps.Searching.TVSearch.Supports("tvdbid"), for example).
 //
 // Errors are reported as by Search: an invalid option is ErrInvalidOption,
 // returned before any request is made; a Newznab error from the indexer is

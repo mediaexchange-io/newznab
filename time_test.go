@@ -1,6 +1,7 @@
 package newznab
 
 import (
+	"encoding/xml"
 	"strings"
 	"testing"
 	"time"
@@ -69,6 +70,28 @@ func TestTimeUnmarshalEmpty(t *testing.T) {
 	Assert.That(len(feed.Channel.Items)).IsEqualTo(2)
 	for _, it := range feed.Channel.Items {
 		Assert.That(it.PubDate.Time).IsEqualTo(time.Time{})
+	}
+}
+
+func TestTimeUnmarshalAttr(t *testing.T) {
+	tests := map[string]time.Time{
+		"Tue, 22 Jun 2010 08:23:38 +0000": time.Date(2010, time.June, 22, 8, 23, 38, 0, time.UTC),
+		"22 Jun 2010 10:23 CEST":          time.Date(2010, time.June, 22, 8, 23, 0, 0, time.UTC),
+		"":                                {},
+		"2010-06-22 08:23:38":             {}, // not RFC 822
+	}
+	for value, want := range tests {
+		t.Run(value, func(t *testing.T) {
+			Assert := assert.With(t)
+
+			var v struct {
+				When Time `xml:"when,attr"`
+			}
+			err := xml.Unmarshal([]byte(`<x when="`+value+`"/>`), &v)
+			Assert.That(err).IsOk()
+			Assert.That(v.When.Equal(want)).IsTrue()
+			Assert.That(v.When.IsZero()).IsEqualTo(want.IsZero())
+		})
 	}
 }
 

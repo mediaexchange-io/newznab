@@ -22,6 +22,13 @@
 // [WithTitle] and [WithAuthor] are [BookSearchOption] values for BookSearch
 // only.
 //
+// [Client.Caps] runs the capabilities function, which describes the indexer:
+// which search functions it offers and the parameters each accepts
+// ([SearchCapability.Supports]), its limits and retention, and the IDs of
+// its categories, groups and genres to pass to [WithCategories],
+// [WithGroups] and [WithGenreIDs]. Use [DecodeCaps] to parse a capabilities
+// document read some other way.
+//
 // [Client.Get] runs the get function, which downloads the NZB of a release
 // and writes it to an [io.Writer]. It takes the release's ID (its GUID);
 // [Item.ID] returns the ID of a search result. Get reports an empty ID as

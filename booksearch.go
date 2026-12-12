@@ -80,8 +80,8 @@ func (p *bookSearchParams) validate() error {
 // not list the query (WithQuery) or the categories (WithCategories) among
 // the book search's parameters, but many indexers accept them. An indexer
 // may answer a parameter it does not support with an empty feed rather than
-// an error; its capabilities (the supportedParams of book-search) list the
-// ones it supports.
+// an error; Client.Caps lists the ones it supports
+// (caps.Searching.BookSearch.Supports("author"), for example).
 //
 // Errors are reported as by Search: an invalid option is ErrInvalidOption,
 // returned before any request is made; a Newznab error from the indexer is

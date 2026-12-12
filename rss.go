@@ -128,6 +128,14 @@ type Attr struct {
 // Decode returns a nil *RSS and an error of type *Error. Any other root
 // element than <rss> or <error> is reported as an error.
 func Decode(r io.Reader) (*RSS, error) {
+	return decodeDocument[RSS](r, "rss")
+}
+
+// decodeDocument reads an XML document from r whose root element is named
+// root, decoding it into a new T. A Newznab error response (an <error> root
+// element) is returned as an error of type *Error, and any other root element
+// as an error.
+func decodeDocument[T any](r io.Reader, root string) (*T, error) {
 	d := xml.NewDecoder(r)
 	d.Entity = xml.HTMLEntity
 	d.CharsetReader = charsetReader
@@ -144,12 +152,12 @@ func Decode(r io.Reader) (*RSS, error) {
 			continue
 		}
 		switch start.Name.Local {
-		case "rss":
-			var feed RSS
-			if err := d.DecodeElement(&feed, &start); err != nil {
-				return nil, fmt.Errorf("newznab: decoding rss: %w", err)
+		case root:
+			v := new(T)
+			if err := d.DecodeElement(v, &start); err != nil {
+				return nil, fmt.Errorf("newznab: decoding %s: %w", root, err)
 			}
-			return &feed, nil
+			return v, nil
 		case "error":
 			apiErr := new(Error)
 			if err := d.DecodeElement(apiErr, &start); err != nil {

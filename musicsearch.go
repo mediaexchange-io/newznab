@@ -90,7 +90,8 @@ func WithYear(y int) MusicSearchOption {
 // parameter). A release matches if it is in any of them. Unlike the movie
 // search's WithGenre, which takes a genre's name, the music search takes the
 // numeric IDs of the indexer's music genres, which it lists in its
-// capabilities. IDs must be positive. Only Client.MusicSearch accepts it.
+// capabilities (see Client.Caps and Caps.Genres). IDs must be positive. Only
+// Client.MusicSearch accepts it.
 func WithGenreIDs(ids ...int) MusicSearchOption {
 	return musicSearchOption(func(p *musicSearchParams) {
 		p.genres = append(p.genres, ids...)
@@ -147,9 +148,9 @@ func (p *musicSearchParams) validate() error {
 // The indexer ANDs the parameters together. The Newznab specification does
 // not list the query (WithQuery) among the music search's parameters, but
 // many indexers accept it. An indexer may answer a parameter it does not
-// support with an empty feed rather than an error; its capabilities (the
-// supportedParams of music-search, or audio-search on some indexers) list the
-// ones it supports.
+// support with an empty feed rather than an error; Client.Caps lists the
+// ones it supports under music-search, or audio-search on some indexers
+// (caps.Searching.Music().Supports("artist"), for example).
 //
 // Errors are reported as by Search: an invalid option is ErrInvalidOption,
 // returned before any request is made; a Newznab error from the indexer is

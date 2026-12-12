@@ -41,6 +41,31 @@ for _, item := range feed.Channel.Items {
 }
 ```
 
+To see what an indexer supports before searching, ask for its capabilities:
+
+```go
+caps, err := client.Caps(ctx)
+if err != nil {
+    // Errors are reported as for searches.
+}
+fmt.Println(caps.Server.Title, caps.Limits.Max, caps.Retention.Days)
+if caps.Searching.TVSearch.Supports("tvdbid") {
+    // The indexer's tv-search accepts TheTVDB IDs (WithTVDBID).
+}
+for _, cat := range caps.Categories {
+    fmt.Println(cat.ID, cat.Name) // IDs for WithCategories
+}
+if cat, ok := caps.Category(5040); ok {
+    fmt.Println(cat.Name) // a category or subcategory by ID
+}
+```
+
+`SupportedParams` and `Supports` use the request's parameter names (such as
+`tvdbid`, `ep` or `genre`), not the option names. Some indexers list the music
+search as `audio-search` rather than `music-search`; `caps.Searching.Music()`
+checks both. `caps.Genres` holds the genre IDs for `WithGenreIDs`, and
+`caps.Groups` the group names for `WithGroups`.
+
 TV searches work the same way, with options for the show, season and
 episode. A show ID (from TheTVDB, TVMaze, TMDB, IMDb or Trakt) finds a show
 more reliably than a query:
@@ -140,7 +165,7 @@ Passing an option to a function that does not accept it is a compile error.
 Given several show or movie IDs, the indexer returns releases that match any
 of them. Indexers differ in which IDs they support; check the
 `supportedParams` of `tv-search`, `movie-search`, `music-search` (or
-`audio-search`) and `book-search` in their capabilities.
+`audio-search`) and `book-search` in their capabilities (`Client.Caps`).
 `WithIMDbID` takes the number without the `tt` prefix. TMDB and Trakt number
 shows and movies separately, so pass a show's ID to `TVSearch` and a movie's
 ID to `MovieSearch`. `WithRageID` is kept for indexers that still hold TVRage
@@ -151,14 +176,15 @@ indexer's music genres.
 ## Command-line demo
 
 `cmd/newznab` is a small command that demonstrates the library, with one
-subcommand per function: `search`, `tvsearch`, `moviesearch`, `musicsearch`,
-`booksearch` and `get`. Each flag maps to one option; flags left out are not
-sent.
+subcommand per function: `caps`, `search`, `tvsearch`, `moviesearch`,
+`musicsearch`, `booksearch` and `get`. Each flag maps to one option; flags
+left out are not sent.
 
 ```sh
 go install github.com/mediaexchange-io/newznab/cmd/newznab@latest
 
 export NEWZNAB_URL=https://indexer.example/api NEWZNAB_APIKEY=your-api-key
+newznab caps
 newznab tvsearch -tvdbid 73739 -season 1 -ep 2
 newznab moviesearch -imdbid tt0133093 -cat 2040
 newznab get 1a2b3c4d5e6f708192a3b4c5d6e7f809
@@ -166,7 +192,9 @@ newznab get 1a2b3c4d5e6f708192a3b4c5d6e7f809
 
 `get` saves the NZB in the current directory as `<title>.nzb`, using the title
 recorded in the NZB (or `-title` if given), and never overwrites an existing
-file. Run `newznab <command> -h` to list a command's flags.
+file. `caps` prints the indexer's search functions and their parameters, its
+limits, and its categories, genres and groups. Run `newznab <command> -h` to
+list a command's flags.
 
 ## Contributing
 

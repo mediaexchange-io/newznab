@@ -1,6 +1,6 @@
 // Command newznab is a small command-line client that demonstrates the
-// newznab library: one subcommand for each search function and one that
-// downloads an NZB file.
+// newznab library: one subcommand for each search function, one that shows
+// the indexer's capabilities and one that downloads an NZB file.
 //
 // Usage:
 //
@@ -38,6 +38,7 @@ type command struct {
 }
 
 var commands = []command{
+	{"caps", "show the indexer's search functions, categories and limits", runCaps},
 	{"search", "free-text search across all categories", runSearch},
 	{"tvsearch", "search for TV episodes", runTVSearch},
 	{"moviesearch", "search for movies", runMovieSearch},

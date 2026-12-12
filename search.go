@@ -13,8 +13,8 @@ import (
 )
 
 // Errors returned by the search functions (Search, TVSearch, MovieSearch,
-// MusicSearch and BookSearch) and, for ErrUnexpectedStatus, by Get. They are
-// wrapped with details, so test for them with errors.Is.
+// MusicSearch and BookSearch) and, for ErrUnexpectedStatus, by Caps and Get.
+// They are wrapped with details, so test for them with errors.Is.
 var (
 	// ErrInvalidOption reports a search option with an invalid value, such
 	// as a negative limit. It is returned without contacting the indexer.
@@ -145,8 +145,9 @@ func WithExtended() CommonOption {
 }
 
 // WithLimit sets the maximum number of items to return. n must not be
-// negative; 0 leaves the indexer's default (see its caps) in effect. Indexers
-// cap the limit at a maximum of their own.
+// negative; 0 leaves the indexer's default in effect. Indexers cap the limit
+// at a maximum of their own. Client.Caps reports both (Limits.Default and
+// Limits.Max).
 func WithLimit(n int) CommonOption {
 	return func(p *commonParams) {
 		p.limit = n
