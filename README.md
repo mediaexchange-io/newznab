@@ -72,6 +72,21 @@ for _, item := range feed.Channel.Items {
 }
 ```
 
+Music searches take the artist, album, record label, track, year and genre
+IDs (from the indexer's capabilities):
+
+```go
+feed, err := client.MusicSearch(ctx,
+    newznab.WithArtist("Bob Smith"),
+    newznab.WithAlbum("Groovy Tunes"),
+    newznab.WithCategories(3000),
+)
+for _, item := range feed.Channel.Items {
+    artist, _ := item.Attr(newznab.AttrArtist)
+    fmt.Println(artist, item.Title)
+}
+```
+
 Options:
 
 | Function                     | Options                                                                                                                   |
@@ -81,15 +96,19 @@ Options:
 | `TVSearch`                   | `WithTVDBID`, `WithTVMazeID`, `WithRageID`, `WithSeason`, `WithEpisode`                                                   |
 | `TVSearch` and `MovieSearch` | `WithIMDbID`, `WithTMDBID`, `WithTraktID`                                                                                 |
 | `MovieSearch`                | `WithGenre`                                                                                                               |
+| `MusicSearch`                | `WithArtist`, `WithAlbum`, `WithLabel`, `WithTrack`, `WithYear`, `WithGenreIDs`                                           |
 
 Passing an option to a function that does not accept it is a compile error.
 Given several show or movie IDs, the indexer returns releases that match any
 of them. Indexers differ in which IDs they support; check the
-`supportedParams` of `tv-search` and `movie-search` in their capabilities.
+`supportedParams` of `tv-search`, `movie-search` and `music-search` (or
+`audio-search`) in their capabilities.
 `WithIMDbID` takes the number without the `tt` prefix. TMDB and Trakt number
 shows and movies separately, so pass a show's ID to `TVSearch` and a movie's
 ID to `MovieSearch`. `WithRageID` is kept for indexers that still hold TVRage
-IDs, but TVRage closed in 2015; prefer another show ID.
+IDs, but TVRage closed in 2015; prefer another show ID. `WithGenre` takes a
+movie genre's name, while `WithGenreIDs` takes the numeric IDs of the
+indexer's music genres.
 
 ## Contributing
 

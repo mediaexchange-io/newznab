@@ -23,7 +23,7 @@ const (
 	AttrComments   = "comments"   // number of comments
 	AttrUsenetDate = "usenetdate" // date posted to Usenet (RFC 822)
 	AttrInfo       = "info"       // URL of the .nfo file
-	AttrYear       = "year"       // release year
+	AttrYear       = "year"       // release year; for music, the album's year
 
 	// TV.
 	AttrSeason    = "season"
@@ -38,7 +38,7 @@ const (
 	AttrTVTitle   = "tvtitle"   // show title
 	AttrTVAirDate = "tvairdate" // episode air date (RFC 822)
 
-	// TV and movies (audio and language also apply to music).
+	// TV and movies (audio, language and genre also apply to music).
 	AttrVideo      = "video"      // video codec
 	AttrAudio      = "audio"      // audio codec
 	AttrResolution = "resolution" // video resolution
@@ -63,7 +63,7 @@ const (
 	AttrTracks = "tracks" // track listing, pipe-separated
 
 	// Music and books.
-	AttrPublisher = "publisher"
+	AttrPublisher = "publisher" // record label for music, publisher for books
 
 	// Several media types.
 	AttrCoverURL         = "coverurl"

@@ -12,8 +12,8 @@ import (
 	"strings"
 )
 
-// Errors returned by the search functions (Search, TVSearch and
-// MovieSearch). They are wrapped with details, so test for them with
+// Errors returned by the search functions (Search, TVSearch, MovieSearch
+// and MusicSearch). They are wrapped with details, so test for them with
 // errors.Is.
 var (
 	// ErrInvalidOption reports a search option with an invalid value, such
@@ -39,13 +39,15 @@ type SearchOption interface {
 
 // CommonOption sets a parameter shared by several search functions, such as
 // the query or the limit. It can be passed to Client.Search as a
-// SearchOption, to Client.TVSearch as a TVSearchOption and to
-// Client.MovieSearch as a MovieSearchOption.
+// SearchOption, to Client.TVSearch as a TVSearchOption, to
+// Client.MovieSearch as a MovieSearchOption and to Client.MusicSearch as a
+// MusicSearchOption.
 type CommonOption func(*commonParams)
 
 func (o CommonOption) applySearch(p *searchParams)           { o(&p.commonParams) }
 func (o CommonOption) applyTVSearch(p *tvSearchParams)       { o(&p.commonParams) }
 func (o CommonOption) applyMovieSearch(p *movieSearchParams) { o(&p.commonParams) }
+func (o CommonOption) applyMusicSearch(p *musicSearchParams) { o(&p.commonParams) }
 
 // searchOption sets a parameter that only Client.Search accepts.
 type searchOption func(*searchParams)

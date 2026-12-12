@@ -5,7 +5,8 @@
 // [WithHTTPClient] configure the client.
 //
 // [Client.Search] runs the search function, [Client.TVSearch] the TV search
-// function and [Client.MovieSearch] the movie search function. Their
+// function, [Client.MovieSearch] the movie search function and
+// [Client.MusicSearch] the music search function. Their
 // parameters are given as options; leave out the ones you do not need.
 // Options every function accepts, such as [WithQuery], [WithCategories] and
 // [WithLimit], are [CommonOption] values. The ID options TVSearch and
@@ -14,8 +15,9 @@
 // compiler rejects them elsewhere: [WithGroups] is a [SearchOption] for Search
 // only; the other show ID options ([WithTVDBID], [WithTVMazeID] and
 // [WithRageID]), [WithSeason] and [WithEpisode] are [TVSearchOption] values for
-// TVSearch only; and [WithGenre] is a [MovieSearchOption] for MovieSearch
-// only.
+// TVSearch only; [WithGenre] is a [MovieSearchOption] for MovieSearch only;
+// and [WithArtist], [WithAlbum], [WithLabel], [WithTrack], [WithYear] and
+// [WithGenreIDs] are [MusicSearchOption] values for MusicSearch only.
 //
 // Every Newznab search function (search, tvsearch, movie, music, book,
 // details, ...) returns an RSS 2.0 feed extended with elements from the
