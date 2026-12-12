@@ -156,7 +156,7 @@ func TestSearchURL(t *testing.T) {
 
 			var p searchParams
 			for _, opt := range tc.opts {
-				opt(&p)
+				opt.applySearch(&p)
 			}
 			Assert.That(p.validate()).IsOk()
 
@@ -177,7 +177,7 @@ func TestSearchURLDoesNotModifyEndpoint(t *testing.T) {
 	Assert := assert.With(t)
 
 	c := newTestClient(t, "https://indexer.example/api?r=1")
-	_ = c.searchURL(&searchParams{query: "x", querySet: true, limit: 5})
+	_ = c.searchURL(&searchParams{commonParams: commonParams{query: "x", querySet: true, limit: 5}})
 	Assert.That(c.endpoint.String()).IsEqualTo("https://indexer.example/api?r=1")
 }
 

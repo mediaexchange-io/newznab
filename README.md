@@ -41,9 +41,37 @@ for _, item := range feed.Channel.Items {
 }
 ```
 
-Search options: `WithQuery`, `WithCategories`, `WithGroups`, `WithAttrs`,
-`WithExtended`, `WithLimit`, `WithOffset`, `WithMaxAge` and
-`WithDeleteFromCart`.
+TV searches work the same way, with options for the show, season and
+episode. A show ID (from TheTVDB, TVMaze, TMDB, IMDb or Trakt) finds a show
+more reliably than a query:
+
+```go
+feed, err := client.TVSearch(ctx,
+    newznab.WithTVDBID(73739),
+    newznab.WithSeason("3"),
+    newznab.WithEpisode("2"),
+)
+for _, item := range feed.Channel.Items {
+    season, _ := item.Attr(newznab.AttrSeason)
+    episode, _ := item.Attr(newznab.AttrEpisode)
+    fmt.Println(season, episode, item.Title)
+}
+```
+
+Options:
+
+| Function   | Options                                                                                                                   |
+|------------|---------------------------------------------------------------------------------------------------------------------------|
+| Both       | `WithQuery`, `WithCategories`, `WithAttrs`, `WithExtended`, `WithLimit`, `WithOffset`, `WithMaxAge`, `WithDeleteFromCart` |
+| `Search`   | `WithGroups`                                                                                                              |
+| `TVSearch` | `WithTVDBID`, `WithTVMazeID`, `WithTMDBID`, `WithIMDbID`, `WithTraktID`, `WithRageID`, `WithSeason`, `WithEpisode`        |
+
+Passing an option to a function that does not accept it is a compile error.
+Given several show IDs, the indexer returns releases that match any of them.
+Indexers differ in which show IDs they support; check the `supportedParams` of
+`tv-search` in their capabilities. `WithIMDbID` takes the number without the
+`tt` prefix. `WithRageID` is kept for indexers that still hold TVRage IDs, but
+TVRage closed in 2015; prefer another show ID.
 
 ## Contributing
 

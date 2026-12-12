@@ -28,9 +28,15 @@ const (
 	// TV.
 	AttrSeason    = "season"
 	AttrEpisode   = "episode"
-	AttrRageID    = "rageid"    // TVRage ID
-	AttrTVTitle   = "tvtitle"   // TVRage show title
-	AttrTVAirDate = "tvairdate" // TVRage air date (RFC 822)
+	AttrTVDBID    = "tvdbid"    // TheTVDB show ID
+	AttrTVMazeID  = "tvmazeid"  // TVMaze show ID
+	AttrTMDBID    = "tmdbid"    // TMDB show (TV) ID
+	AttrIMDBID    = "imdbid"    // IMDb show ID, which may carry the "tt" prefix
+	AttrTraktID   = "traktid"   // Trakt show ID
+	AttrRageID    = "rageid"    // TVRage show ID (TVRage closed in 2015)
+	AttrTVRageID  = "tvrageid"  // TVRage show ID, as some indexers name it
+	AttrTVTitle   = "tvtitle"   // show title
+	AttrTVAirDate = "tvairdate" // episode air date (RFC 822)
 
 	// TV and movies (audio and language also apply to music).
 	AttrVideo      = "video"      // video codec

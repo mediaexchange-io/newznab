@@ -12,34 +12,49 @@ import (
 	"strings"
 )
 
-// Errors returned by Search. They are wrapped with details, so test for them
-// with errors.Is.
+// Errors returned by Search and TVSearch. They are wrapped with details, so
+// test for them with errors.Is.
 var (
 	// ErrInvalidOption reports a search option with an invalid value, such
-	// as a negative limit. Search returns it without contacting the indexer.
+	// as a negative limit. It is returned without contacting the indexer.
 	ErrInvalidOption = errors.New("newznab: invalid option")
 
 	// ErrUnexpectedStatus reports an HTTP response with a status other than
 	// 2xx whose body is not a Newznab error. Newznab reports its own errors
-	// as an <error> document (see Error), which Search returns as *Error
+	// as an <error> document (see Error), which is returned as *Error
 	// whatever the status, so this usually comes from a proxy or a
 	// misconfigured endpoint.
 	ErrUnexpectedStatus = errors.New("newznab: unexpected HTTP status")
 )
 
-// SearchOption sets a parameter of a search. Pass options to Client.Search;
-// they are applied in order. Options that take a single value replace the
-// value of an earlier option of the same kind; options that take a list add
-// to it.
-type SearchOption func(*searchParams)
+// SearchOption sets a parameter of Client.Search. The options that Search
+// shares with other search functions are CommonOption values; WithGroups is
+// specific to Search. Options are applied in order. Options that take a
+// single value replace the value of an earlier option of the same kind;
+// options that take a list add to it.
+type SearchOption interface {
+	applySearch(*searchParams)
+}
 
-// searchParams holds the parameters of a t=search request. Zero values mean
-// "not sent", leaving the indexer's default in effect.
-type searchParams struct {
+// CommonOption sets a parameter shared by several search functions, such as
+// the query or the limit. It can be passed to Client.Search as a SearchOption
+// and to Client.TVSearch as a TVSearchOption.
+type CommonOption func(*commonParams)
+
+func (o CommonOption) applySearch(p *searchParams)     { o(&p.commonParams) }
+func (o CommonOption) applyTVSearch(p *tvSearchParams) { o(&p.commonParams) }
+
+// searchOption sets a parameter that only Client.Search accepts.
+type searchOption func(*searchParams)
+
+func (o searchOption) applySearch(p *searchParams) { o(p) }
+
+// commonParams holds the parameters shared by the search functions. Zero
+// values mean "not sent", leaving the indexer's default in effect.
+type commonParams struct {
 	query      string
 	querySet   bool
 	categories []int
-	groups     []string
 	attrs      []string
 	extended   bool
 	limit      int
@@ -48,11 +63,17 @@ type searchParams struct {
 	delete     bool
 }
 
+// searchParams holds the parameters of a t=search request.
+type searchParams struct {
+	commonParams
+	groups []string
+}
+
 // WithQuery sets the search terms (the q parameter). The indexer matches
 // them case-insensitively. q must not be empty or blank: to list everything
 // in some categories, leave WithQuery out.
-func WithQuery(q string) SearchOption {
-	return func(p *searchParams) {
+func WithQuery(q string) CommonOption {
+	return func(p *commonParams) {
 		p.query = q
 		p.querySet = true
 	}
@@ -61,34 +82,35 @@ func WithQuery(q string) SearchOption {
 // WithCategories restricts the search to the given category IDs, such as
 // 5040 (TV > HD). A release matches if it is in any of them. Category IDs
 // must be positive. The indexer skips IDs it does not support.
-func WithCategories(ids ...int) SearchOption {
-	return func(p *searchParams) {
+func WithCategories(ids ...int) CommonOption {
+	return func(p *commonParams) {
 		p.categories = append(p.categories, ids...)
 	}
 }
 
 // WithGroups restricts the search to the given Usenet groups, such as
 // alt.binaries.teevee. Group names must not be blank or contain commas.
+// Only Client.Search accepts it.
 func WithGroups(groups ...string) SearchOption {
-	return func(p *searchParams) {
+	return searchOption(func(p *searchParams) {
 		p.groups = append(p.groups, groups...)
-	}
+	})
 }
 
 // WithAttrs asks for the given extended attributes on each item, in addition
 // to the indexer's default set. Use the Attr* constants, such as AttrGrabs.
 // Names must not be blank or contain commas. The indexer ignores WithAttrs
 // when WithExtended is given.
-func WithAttrs(names ...string) SearchOption {
-	return func(p *searchParams) {
+func WithAttrs(names ...string) CommonOption {
+	return func(p *commonParams) {
 		p.attrs = append(p.attrs, names...)
 	}
 }
 
 // WithExtended asks for every extended attribute the indexer has for each
 // item.
-func WithExtended() SearchOption {
-	return func(p *searchParams) {
+func WithExtended() CommonOption {
+	return func(p *commonParams) {
 		p.extended = true
 	}
 }
@@ -96,8 +118,8 @@ func WithExtended() SearchOption {
 // WithLimit sets the maximum number of items to return. n must not be
 // negative; 0 leaves the indexer's default (see its caps) in effect. Indexers
 // cap the limit at a maximum of their own.
-func WithLimit(n int) SearchOption {
-	return func(p *searchParams) {
+func WithLimit(n int) CommonOption {
+	return func(p *commonParams) {
 		p.limit = n
 	}
 }
@@ -105,56 +127,64 @@ func WithLimit(n int) SearchOption {
 // WithOffset skips the first n matches, for paging through results with
 // WithLimit. n must not be negative. The feed's Channel.Response reports the
 // offset and the total number of matches.
-func WithOffset(n int) SearchOption {
-	return func(p *searchParams) {
+func WithOffset(n int) CommonOption {
+	return func(p *commonParams) {
 		p.offset = n
 	}
 }
 
 // WithMaxAge restricts the search to releases posted to Usenet in the last
 // days days. days must not be negative; 0 means no restriction.
-func WithMaxAge(days int) SearchOption {
-	return func(p *searchParams) {
+func WithMaxAge(days int) CommonOption {
+	return func(p *commonParams) {
 		p.maxAge = days
 	}
 }
 
 // WithDeleteFromCart asks the indexer to remove each item from the user's
 // cart when it is downloaded.
-func WithDeleteFromCart() SearchOption {
-	return func(p *searchParams) {
+func WithDeleteFromCart() CommonOption {
+	return func(p *commonParams) {
 		p.delete = true
 	}
 }
 
+// invalidOption returns an error wrapping ErrInvalidOption with a message
+// formatted from format and args.
+func invalidOption(format string, args ...any) error {
+	return fmt.Errorf("%w: %s", ErrInvalidOption, fmt.Sprintf(format, args...))
+}
+
 // validate reports the first invalid parameter, wrapped in ErrInvalidOption.
-func (p *searchParams) validate() error {
-	invalid := func(format string, args ...any) error {
-		return fmt.Errorf("%w: %s", ErrInvalidOption, fmt.Sprintf(format, args...))
-	}
+func (p *commonParams) validate() error {
 	if p.querySet && strings.TrimSpace(p.query) == "" {
-		return invalid("query must not be empty or blank")
+		return invalidOption("query must not be empty or blank")
 	}
 	for _, id := range p.categories {
 		if id <= 0 {
-			return invalid("category %d is not positive", id)
+			return invalidOption("category %d is not positive", id)
 		}
-	}
-	if err := validateList("group", p.groups); err != nil {
-		return err
 	}
 	if err := validateList("attribute", p.attrs); err != nil {
 		return err
 	}
 	switch {
 	case p.limit < 0:
-		return invalid("limit %d is negative", p.limit)
+		return invalidOption("limit %d is negative", p.limit)
 	case p.offset < 0:
-		return invalid("offset %d is negative", p.offset)
+		return invalidOption("offset %d is negative", p.offset)
 	case p.maxAge < 0:
-		return invalid("max age %d is negative", p.maxAge)
+		return invalidOption("max age %d is negative", p.maxAge)
 	}
 	return nil
+}
+
+// validate reports the first invalid parameter, wrapped in ErrInvalidOption.
+func (p *searchParams) validate() error {
+	if err := p.commonParams.validate(); err != nil {
+		return err
+	}
+	return validateList("group", p.groups)
 }
 
 // validateList checks names sent as a comma-separated list: each must be
@@ -162,13 +192,45 @@ func (p *searchParams) validate() error {
 func validateList(kind string, names []string) error {
 	for _, name := range names {
 		if strings.TrimSpace(name) == "" {
-			return fmt.Errorf("%w: %s name must not be empty or blank", ErrInvalidOption, kind)
+			return invalidOption("%s name must not be empty or blank", kind)
 		}
 		if strings.Contains(name, ",") {
-			return fmt.Errorf("%w: %s name %q contains a comma", ErrInvalidOption, kind, name)
+			return invalidOption("%s name %q contains a comma", kind, name)
 		}
 	}
 	return nil
+}
+
+// encode sets the query parameters for p in query.
+func (p *commonParams) encode(query url.Values) {
+	if p.querySet {
+		query.Set("q", p.query)
+	}
+	if len(p.categories) > 0 {
+		ids := make([]string, len(p.categories))
+		for i, id := range p.categories {
+			ids[i] = strconv.Itoa(id)
+		}
+		query.Set("cat", strings.Join(ids, ","))
+	}
+	if len(p.attrs) > 0 {
+		query.Set("attrs", strings.Join(p.attrs, ","))
+	}
+	if p.extended {
+		query.Set("extended", "1")
+	}
+	if p.limit > 0 {
+		query.Set("limit", strconv.Itoa(p.limit))
+	}
+	if p.offset > 0 {
+		query.Set("offset", strconv.Itoa(p.offset))
+	}
+	if p.maxAge > 0 {
+		query.Set("maxage", strconv.Itoa(p.maxAge))
+	}
+	if p.delete {
+		query.Set("del", "1")
+	}
 }
 
 // Search runs the Newznab search function (t=search), which searches all
@@ -193,7 +255,7 @@ func validateList(kind string, names []string) error {
 func (c *Client) Search(ctx context.Context, opts ...SearchOption) (*RSS, error) {
 	var p searchParams
 	for _, opt := range opts {
-		opt(&p)
+		opt.applySearch(&p)
 	}
 	if err := p.validate(); err != nil {
 		return nil, err
@@ -203,43 +265,29 @@ func (c *Client) Search(ctx context.Context, opts ...SearchOption) (*RSS, error)
 
 // searchURL returns the request URL for a search with parameters p.
 func (c *Client) searchURL(p *searchParams) *url.URL {
-	u := *c.endpoint
-	query := u.Query()
-	query.Set("t", "search")
-	query.Set("apikey", c.apiKey)
-	// Decode parses only XML.
-	query.Set("o", "xml")
-	if p.querySet {
-		query.Set("q", p.query)
-	}
-	if len(p.categories) > 0 {
-		ids := make([]string, len(p.categories))
-		for i, id := range p.categories {
-			ids[i] = strconv.Itoa(id)
-		}
-		query.Set("cat", strings.Join(ids, ","))
-	}
+	query := c.newQuery("search")
+	p.commonParams.encode(query)
 	if len(p.groups) > 0 {
 		query.Set("group", strings.Join(p.groups, ","))
 	}
-	if len(p.attrs) > 0 {
-		query.Set("attrs", strings.Join(p.attrs, ","))
-	}
-	if p.extended {
-		query.Set("extended", "1")
-	}
-	if p.limit > 0 {
-		query.Set("limit", strconv.Itoa(p.limit))
-	}
-	if p.offset > 0 {
-		query.Set("offset", strconv.Itoa(p.offset))
-	}
-	if p.maxAge > 0 {
-		query.Set("maxage", strconv.Itoa(p.maxAge))
-	}
-	if p.delete {
-		query.Set("del", "1")
-	}
+	return c.requestURL(query)
+}
+
+// newQuery returns the query parameters of a request for the Newznab
+// function named function: the endpoint's own parameters plus t, apikey
+// and o.
+func (c *Client) newQuery(function string) url.Values {
+	query := c.endpoint.Query()
+	query.Set("t", function)
+	query.Set("apikey", c.apiKey)
+	// Decode parses only XML.
+	query.Set("o", "xml")
+	return query
+}
+
+// requestURL returns a copy of the endpoint with query as its query string.
+func (c *Client) requestURL(query url.Values) *url.URL {
+	u := *c.endpoint
 	u.RawQuery = query.Encode()
 	return &u
 }
