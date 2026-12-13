@@ -8,6 +8,26 @@ Client library for searching NZB indexers for content on Usenet.
 
 ## Features
 
+* Every Newznab search function: general search (`Search`), TV (`TVSearch`),
+  movies (`MovieSearch`), music (`MusicSearch`) and books (`BookSearch`).
+* Search by show or movie ID: TheTVDB, TVMaze, TVRage, IMDb, TMDB and Trakt.
+* Type-safe functional options: passing an option to a search that does not
+  accept it is a compile error, and invalid values are rejected before any
+  request is sent (`ErrInvalidOption`).
+* Indexer capabilities (`Caps`): server info, limits, retention, supported
+  search parameters, categories, genres and groups.
+* NZB downloads (`Get`) streamed to any `io.Writer`, with the suggested
+  filename, size and `X-DNZB-*` headers.
+* Typed accessors for Newznab item attributes: release ID, size, categories,
+  grabs, files, comments, password status and Usenet date.
+* Typed errors: Newznab error codes as `*Error`, whatever HTTP status the
+  indexer sends, plus sentinel errors for use with `errors.Is`.
+* The API key never appears in returned errors.
+* Tolerant of real-world indexers: lenient date and number parsing,
+  Windows-1252 feeds, and `audio-search` as an alias for `music-search`.
+* Context support on every request, and a pluggable `*http.Client`.
+* A command-line demo (`cmd/newznab`) covering every function.
+
 ## Usage
 
 ```go
