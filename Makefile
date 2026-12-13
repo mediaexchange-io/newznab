@@ -1,16 +1,20 @@
+# Name of the project
+NAME=$(shell basename $(CURDIR))
+
 .PHONY: help
 help: ## Display valid Makefile targets.
-	@echo 'targets:'
+	@echo "Project ${NAME} targets:"
 	@echo
 	@grep -E '^[a-zA-Z_-]+:\s*##\s*.*$$' $(MAKEFILE_LIST) | sed -H 's/:\s*##\s*/#/' | column -s '#' -t
+	@echo
 
 .PHONY: build
 build: ## Build the newznab demo command line app
-	@go build -o newznab ./cmd/newznab
+	@go build -o ${NAME} ./cmd/newznab
 
 .PHONY: clean
 clean: ## Clean up build artifacts
-	@rm -f coverage.out coverage.html newznab
+	@rm -f coverage.out coverage.html ${NAME}
 
 .PHONY: update
 update: ## Updates go module dependencies
